@@ -1,0 +1,32 @@
+/* Navy palette preview: shared colors plus the existing custom surfaces. */
+:root {
+  --ink:#0b1930;
+  --panel:#12243f;
+  --line:#2a3d59;
+  --text:#f0f5fc;
+  --muted:#adbcd0;
+  --mint:#c3f092;
+}
+.portfolio-nav{background:rgba(11,25,48,.95)}
+.portfolio-footer{background:#0e1e35}
+.portfolio-site .how-i-work{background:radial-gradient(ellipse at 50% 35%,#203c5c60,transparent 70%),var(--panel);border-color:var(--line)}
+.portfolio-site .how-steps{background:#1b3250}
+.portfolio-site .how-description{color:#c1cede}
+.portfolio-site .journey-workspace{background:radial-gradient(ellipse at top right,#23496760,transparent 65%),#0e2039;border-color:var(--line)}
+.portfolio-site .journey-node{background:#152a45;border-color:#304763}
+.portfolio-site .journey-node.is-active{background:#1c3a46;border-color:var(--mint)}
+.portfolio-site .journey-path:before{background:#3a5674}
+.portfolio-site .journey-preview{background:#0b1930;border-color:var(--line)}
+.portfolio-site .journey-foundation{border-color:var(--line)}
+.portfolio-site .journey-stack{color:#c2cede}
+.portfolio-site .showcase-image,.portfolio-site .project-image{background:#132a45}
+.portfolio-site .certificate-showcase-card .showcase-image{background:#f1f2ef}
+.portfolio-site .project-tags li{background:#1b3250}
+.portfolio-site .certificate-placeholder{background:linear-gradient(135deg,#203b53,#102440)}
+.portfolio-site .about-project-visual,.portfolio-site .about-contact-visual{background:#0c1c34}
+.portfolio-site .contact-visual-network>span{background:#1b3250;border-color:#3a5674}
+.portfolio-site .contact-globe{background:radial-gradient(ellipse at center,#27476070,transparent 68%),#0d2038}
+.portfolio-site .globe-toggle{border-color:#3a5674}
+.portfolio-site .globe-location{border-color:var(--line)}
+.portfolio-site .certificate-list>li{border-color:var(--line)}
+@media(max-width:900px){.portfolio-nav .nav-links.is-open{background:#10223d}}

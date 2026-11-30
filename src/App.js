@@ -7,6 +7,7 @@ import { useEffect, useState } from "react";
 import { Route, HashRouter as Router, Routes } from "react-router-dom";import "./App.css";
 import Home from "./Home";
 import "./portfolio.css";
+import "./navy-theme.css";
 import Projects from "./Projects";
 import IncidentManagement from "./IncidentManagement";
 import ProjectDetail from "./ProjectDetail";
