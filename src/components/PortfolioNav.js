@@ -2,7 +2,7 @@ import { Text, useLanguage, LanguageSwitcher } from "../i18n/Language";
 import { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { ArrowUpRight, Github, Menu, X } from "lucide-react";
-import portrait from "../images/hamza-kiry.webp";
+import portrait from "../images/hamza-kiry-cv-avatar.webp";
 
 export default function PortfolioNav() {
   const { t } = useLanguage();
