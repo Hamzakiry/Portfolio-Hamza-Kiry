@@ -31,7 +31,7 @@ export default function ProjectDetail() {
       </section>
       <section className="project-detail-section" aria-labelledby="project-architecture">
         <span className="eyebrow">02 / <Text value="ARCHITECTURE"/></span><h2 id="project-architecture"><Text value="How the project is organized"/></h2>
-        <ol className="architecture-flow" aria-label={t("Application architecture")}>{details.flow.map(layer => <li key={layer}>{layer}</li>)}</ol>
+        <ol className="architecture-flow" aria-label={t("Application architecture")}>{details.flow.map(layer => <li key={layer}><Text value={layer}/></li>)}</ol>
       </section>
       <section className="project-detail-section" aria-labelledby="project-learning">
         <span className="eyebrow">03 / <Text value="DELIVERY & LEARNING"/></span><h2 id="project-learning"><Text value="Technical practice and scope"/></h2>
@@ -42,7 +42,10 @@ export default function ProjectDetail() {
         <div className="project-evidence-grid"><figure className="evidence-wide">
           <a href={project.thumbnail} target="_blank" rel="noopener noreferrer" aria-label={t("Open full-resolution image")+': '+t(project.title)}><img src={project.thumbnail} alt={t(project.title)} loading="lazy" decoding="async"/></a>
           <figcaption><h3><Text value={project.title}/></h3><p><Text value={details.previewCaption || "Existing portfolio visual. Open the image at full resolution."}/></p><a href={project.thumbnail} target="_blank" rel="noopener noreferrer"><Text value="Open full-resolution image"/><ArrowUpRight size={14}/></a></figcaption>
-        </figure></div>
+        </figure>{details.screenshots?.map(shot => <figure key={shot.src} className={shot.portrait ? "evidence-mobile" : undefined}>
+          <a href={shot.src} target="_blank" rel="noopener noreferrer" aria-label={t("Open full-resolution image")+': '+t(shot.title)}><img src={shot.src} alt={t(shot.alt)} loading="lazy" decoding="async"/></a>
+          <figcaption><h3><Text value={shot.title}/></h3><p><Text value={shot.caption}/></p><a href={shot.src} target="_blank" rel="noopener noreferrer"><Text value="Open full-resolution image"/><ArrowUpRight size={14}/></a></figcaption>
+        </figure>)}</div>
       </section>
     </>}
   </main><PortfolioFooter/></div>;

@@ -46,3 +46,20 @@ test('unknown project offers a return to the gallery', () => {
   expect(screen.getByRole('link',{name:'Back to projects'})).toHaveAttribute('href','/projects');
 });
 
+test('Nador case study distinguishes the internship from the rebuild and shows real evidence', () => {
+  const project = products.find(item => item.title === 'Nador Flight Monitor');
+  mount(project.detailsPath, <Routes><Route path="/projects/:slug" element={<ProjectDetail/>}/></Routes>);
+  expect(screen.getByRole('heading', {level:1, name:'Nador Flight Monitor'})).toBeInTheDocument();
+  expect(document.querySelector('.project-context')).toHaveTextContent('2023');
+  expect(document.querySelector('.project-scope-note')).toHaveTextContent('December 2026');
+  expect(document.querySelector('.project-tags')).toHaveTextContent('Flutter');
+  expect(document.querySelector('.project-tags')).toHaveTextContent('OpenSky');
+  expect(document.querySelectorAll('.project-evidence-grid figure')).toHaveLength(3);
+  expect(screen.getByAltText(/narrow screen/)).toHaveAttribute('src',project.details.screenshots[0].src);
+  expect(document.querySelector('main')).not.toHaveTextContent('Streamlit');
+  fireEvent.click(screen.getByRole('button', {name:'Français'}));
+  expect(screen.getByRole('heading', {level:1, name:'Suivi des vols à Nador'})).toBeInTheDocument();
+  expect(screen.getByAltText(/écran étroit/)).toBeInTheDocument();
+  expect(document.querySelector('.architecture-flow')).toHaveTextContent('Détail d’un vol');
+});
+

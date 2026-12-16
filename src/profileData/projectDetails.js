@@ -1,3 +1,6 @@
+import flightMobile from "../images/nador-flight-monitor/live-mobile.webp";
+import flightWorld from "../images/nador-flight-monitor/live-world.webp";
+
 // Case-study summaries based on the linked public repositories.
 export const projectDetails = {
   "Intelligent Quotation with Odoo 17 & Local AI": {
@@ -61,29 +64,31 @@ export const projectDetails = {
       "Chart.js"
     ]
   },
-  "Flight-Radar-Analytics-Dashboard": {
+  "Nador Flight Monitor": {
     "slug": "flight-radar-analytics",
-    "context": "DATA ANALYTICS / AVIATION",
-    "goal": "Turn flight data into an interactive view of airline activity and traffic patterns.",
+    "context": "ONE-MONTH INTERNSHIP CONTEXT / 2023 · FLUTTER REBUILD / 2026",
+    "goal": "Make flight observations easy to consult through a simple map, searchable list and flight details.",
     "features": [
-      "Collect flight data through the FlightRadar24 API wrapper.",
-      "Analyze active flights, airlines, airports and average aircraft speeds.",
-      "Present statistics with Streamlit and interactive Plotly charts."
+      "Display all valid OpenSky aircraft observations received worldwide, with map markers when positions are available.",
+      "Search by callsign, ICAO24 address or country and inspect altitude, ground speed, heading and last observation.",
+      "Switch between the Nador map and a world view; refresh a timestamped snapshot on demand.",
+      "Keep the explicit demo separate from the live source and show errors when data cannot be refreshed."
     ],
     "flow": [
-      "FlightRadarAPI",
-      "Python / Pandas",
-      "Analysis",
-      "Streamlit / Plotly"
+      "OpenSky / states/all",
+      "Dart / validation",
+      "Flutter / map and list",
+      "Flight details"
     ],
-    "learning": "Connect API collection, tabular processing and dashboard design in a data analytics workflow.",
-    "scope": "Educational project using an unofficial API wrapper. Available data depends on the upstream service.",
+    "learning": "Practised API integration, unit conversion, data validation and mobile layouts with automated tests. The current Flutter version is an improvement after the internship.",
+    "scope": "Internship context: one month at Nador El Aroui Airport in 2023. The Flutter rebuild and screenshots date from December 2026. OpenSky coverage is not exhaustive and this endpoint does not provide commercial routes or airlines. No operational airport deployment is claimed.",
+    "previewCaption": "Real screenshot of the current Flutter application using OpenSky observations. Captured in December 2026, after the internship.",
     "technologies": [
-      "Python",
-      "FlightRadarAPI",
-      "Pandas",
-      "Streamlit",
-      "Plotly"
+      "Flutter", "Dart", "OpenSky API", "OpenStreetMap", "Python"
+    ],
+    "screenshots": [
+      { "src": flightMobile, "portrait": true, "title": "Mobile layout", "alt": "Flutter flight-monitoring app showing live OpenSky positions and a flight list on a narrow screen", "caption": "Real browser capture at mobile width. The source and snapshot time are visible." },
+      { "src": flightWorld, "title": "World view and flight details", "alt": "World map of OpenSky aircraft observations with the selected flight details", "caption": "Aircraft are shown as points at world scale. Zoom in to select individual aircraft." }
     ]
   },
   "Sneaks": {

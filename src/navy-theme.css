@@ -31,3 +31,4 @@
 .portfolio-site .certificate-list>li{border-color:var(--line)}
 @media(max-width:900px){.portfolio-nav .nav-links.is-open{background:#10223d}}
 .hero-copy .hero-portrait{transform:none;object-position:center top}
+@media(max-width:700px){.project-evidence-grid figure.evidence-mobile img{max-height:none}}

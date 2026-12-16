@@ -3,7 +3,7 @@ import { projectDetails } from "./projectDetails";
 import sapIncidentImage from "../images/sap-incident-management/incidents-list.webp";
 import Pro1 from "../images/Pro1.webp";
 import Pro2 from "../images/Pro2.webp";
-import Pro3 from "../images/Pro3.webp";
+import flightImage from "../images/nador-flight-monitor/live-desktop.webp";
 import Pro4 from "../images/Pro4.webp";
 import Pro5 from "../images/Pro5.webp";
 import Pro6 from "../images/Pro6.webp";
@@ -35,11 +35,11 @@ const projectData = [
     description: "An e-commerce application focused on online shopping features.",
   },
   {
-    title: "Flight-Radar-Analytics-Dashboard",
+    title: "Nador Flight Monitor",
     link: "https://github.com/Hamzakiry/Flight-Radar-Analytics-Dashboard",
-    thumbnail: Pro3,
-    technologies: ["FlightRadar24 API"],
-    description: "Flight Radar Analytics Dashboard is a data analysis and visualization project that collects real-time flight data using the FlightRadar24 API and transforms it into meaningful insights through interactive dashboards and analytics.The goal of this project is to explore aviation data, analyze airline activity, and visualize global flight traffic patterns.This project was developed as part of a data engineering and analytics learning portfolio.",
+    thumbnail: flightImage,
+    technologies: ["Flutter", "Dart", "OpenSky API", "OpenStreetMap"],
+    description: "Simple flight-monitoring app with a map, search and flight details using live OpenSky observations. Current Flutter/Dart rebuild of a project linked to a one-month internship in Nador in 2023.",
   },
   {
     title: "Sneaks",

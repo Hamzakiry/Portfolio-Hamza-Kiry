@@ -16,7 +16,7 @@ export default function ResumeOverview() {
       <article className="resume-card"><h3><Briefcase size={20}/><Text value={" Experience"}/></h3><ol className="resume-timeline">
         <li><h4><Text value={"MEDIA TELECOM"}/></h4><span><Text value={"Engineering Assistant Intern · Agadir"}/></span><p><Text value={"ERP and AI solution addressing business needs, using Odoo 17 and decision support."}/></p></li>
         <li><h4><Text value={"Al Karama Private School"}/></h4><span><Text value={"Web Development Intern"}/></span><p><Text value={"School management website covering students, classes and absence tracking."}/></p></li>
-        <li><h4><Text value={"Nador El Aroui Airport"}/></h4><span><Text value={"Mobile Development Intern · Flutter / Dart"}/></span><p><Text value={"Real-time flight tracking, aircraft visualization and flight information."}/></p></li>
+        <li><h4><Text value={"Nador El Aroui Airport"}/></h4><span><Text value={"Development Intern · 1 month · 2023"}/></span><p><Text value={"Flight-tracking internship project, rebuilt with Flutter/Dart after the internship."}/></p></li>
       </ol></article>
       <article className="resume-card"><h3><GraduationCap size={20}/><Text value={" Education"}/></h3><ol className="resume-timeline">
         <li><span className="resume-date"><Text value={"2024 — 2027"}/></span><h4><Text value={"Agadir Polytechnic School"}/></h4><p><Text value={"Engineering Cycle · Computer Engineering, AI & Big Data"}/></p></li>

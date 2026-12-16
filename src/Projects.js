@@ -11,7 +11,7 @@ const categories = {
  "Atelier Stock — SAP CAP": ["SAP", "Web & ERP"],
  "SAP Incident Management": ["SAP", "Web & ERP"],
  "Intelligent Quotation with Odoo 17 & Local AI": ["AI", "Web & ERP"],
- "Flight-Radar-Analytics-Dashboard": ["Big Data"],
+ "Nador Flight Monitor": ["Mobile"],
  "COVID-19 Global Dashboard": ["Big Data"],
  "House Price Prediction using Machine Learning": ["AI"],
  "Face Recognition Kotlin": ["AI", "Mobile"],
