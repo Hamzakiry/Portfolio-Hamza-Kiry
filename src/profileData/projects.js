@@ -39,7 +39,7 @@ const projectData = [
     link: "https://github.com/Hamzakiry/Flight-Radar-Analytics-Dashboard",
     thumbnail: flightImage,
     technologies: ["Flutter", "Dart", "OpenSky API", "OpenStreetMap"],
-    description: "Simple flight-monitoring app with a map, search and flight details using live OpenSky observations. Current Flutter/Dart rebuild of a project linked to a one-month internship in Nador in 2023.",
+    description: "Simple flight-monitoring app with a map, search and flight details using live OpenSky observations. Current Flutter/Dart rebuild of a project linked to a one-month internship in Nador in August 2024.",
   },
   {
     title: "Sneaks",

@@ -50,7 +50,7 @@ test('Nador case study distinguishes the internship from the rebuild and shows r
   const project = products.find(item => item.title === 'Nador Flight Monitor');
   mount(project.detailsPath, <Routes><Route path="/projects/:slug" element={<ProjectDetail/>}/></Routes>);
   expect(screen.getByRole('heading', {level:1, name:'Nador Flight Monitor'})).toBeInTheDocument();
-  expect(document.querySelector('.project-context')).toHaveTextContent('2023');
+  expect(document.querySelector('.project-context')).toHaveTextContent('AUGUST 2024');
   expect(document.querySelector('.project-scope-note')).toHaveTextContent('December 2026');
   expect(document.querySelector('.project-tags')).toHaveTextContent('Flutter');
   expect(document.querySelector('.project-tags')).toHaveTextContent('OpenSky');

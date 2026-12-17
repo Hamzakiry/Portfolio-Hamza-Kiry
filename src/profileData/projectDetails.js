@@ -66,7 +66,7 @@ export const projectDetails = {
   },
   "Nador Flight Monitor": {
     "slug": "flight-radar-analytics",
-    "context": "ONE-MONTH INTERNSHIP CONTEXT / 2023 · FLUTTER REBUILD / 2026",
+    "context": "ONE-MONTH INTERNSHIP CONTEXT / AUGUST 2024 · FLUTTER REBUILD / 2026",
     "goal": "Make flight observations easy to consult through a simple map, searchable list and flight details.",
     "features": [
       "Display all valid OpenSky aircraft observations received worldwide, with map markers when positions are available.",
@@ -81,7 +81,7 @@ export const projectDetails = {
       "Flight details"
     ],
     "learning": "Practised API integration, unit conversion, data validation and mobile layouts with automated tests. The current Flutter version is an improvement after the internship.",
-    "scope": "Internship context: one month at Nador El Aroui Airport in 2023. The Flutter rebuild and screenshots date from December 2026. OpenSky coverage is not exhaustive and this endpoint does not provide commercial routes or airlines. No operational airport deployment is claimed.",
+    "scope": "Internship context: one month at Nador El Aroui Airport in August 2024. The Flutter rebuild and screenshots date from December 2026. OpenSky coverage is not exhaustive and this endpoint does not provide commercial routes or airlines. No operational airport deployment is claimed.",
     "previewCaption": "Real screenshot of the current Flutter application using OpenSky observations. Captured in December 2026, after the internship.",
     "technologies": [
       "Flutter", "Dart", "OpenSky API", "OpenStreetMap", "Python"
