@@ -1,3 +1,6 @@
+import karamaMobile from "../images/al-karama/home-mobile.webp";
+import karamaServices from "../images/al-karama/services-desktop.webp";
+import karamaRegistration from "../images/al-karama/preinscription-desktop.webp";
 import flightMobile from "../images/nador-flight-monitor/live-mobile.webp";
 import flightWorld from "../images/nador-flight-monitor/live-world.webp";
 
@@ -134,28 +137,53 @@ export const projectDetails = {
     ]
   },
   "Al Karama": {
-    "slug": "al-karama",
-    "context": "SCHOOL WEBSITE / TIZNIT",
-    "goal": "Present the Al Karama nursery and primary school in Tiznit through an accessible web presence.",
-    "features": [
-      "Organize school information into home, about, classes, gallery and contact pages.",
-      "Use responsive navigation, school imagery and a registration entry point."
-    ],
-    "flow": [
-      "HTML pages",
-      "Bootstrap / CSS",
-      "JavaScript interactions",
-      "School information"
-    ],
-    "learning": "Practise multi-page site structure, responsive layouts and information hierarchy.",
-    "scope": "A school presentation site. Online registration processing and contact-message delivery have not been verified for this case study.",
-    "technologies": [
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Bootstrap"
-    ]
-  },
+  "slug": "al-karama",
+  "context": "TWO-MONTH INTERNSHIP / SCHOOL WEBSITE · IMPROVED IN DECEMBER 2026",
+  "goal": "Help families discover Al Karama school in Tiznit, its classes and activities, and prepare a pre-enrolment request without creating an account.",
+  "features": [
+    "Present the school, classes, services and photo gallery with responsive navigation.",
+    "Guide families through pre-enrolment: essential information, an editable review, validation and a downloadable receipt.",
+    "Validate contact and pre-enrolment requests with PHP and store them in SQLite outside the public site directory."
+  ],
+  "flow": [
+    "HTML / Bootstrap / CSS",
+    "JavaScript / Request review",
+    "PHP / Server validation",
+    "SQLite / Private storage"
+  ],
+  "learning": "Practise information architecture, mobile layouts, accessible forms, server-side validation and simple data persistence for a school website.",
+  "scope": "Two-month internship context. The current improvements and screenshots date from December 2026, after the original internship. This version has no login or administration. Demonstration requests use fictitious data; no email is sent and receipt does not confirm admission.",
+  "technologies": [
+    "HTML",
+    "CSS",
+    "Bootstrap",
+    "JavaScript",
+    "PHP",
+    "SQLite"
+  ],
+  "previewCaption": "Real screenshot of the improved school website, using images from the existing Al Karama site.",
+  "screenshots": [
+    {
+      "src": karamaMobile,
+      "title": "A mobile school website",
+      "alt": "Al Karama school homepage on a narrow screen",
+      "caption": "Responsive presentation and direct access to school information and pre-enrolment.",
+      "portrait": true
+    },
+    {
+      "src": karamaServices,
+      "title": "Services and activities",
+      "alt": "Al Karama services page presenting languages, computing, arts and sport",
+      "caption": "Activities grouped clearly so families can discover the school offering."
+    },
+    {
+      "src": karamaRegistration,
+      "title": "Pre-enrolment without an account",
+      "alt": "Al Karama pre-enrolment form with child and guardian information fields",
+      "caption": "A structured request with a review step and receipt. Screenshot of the local demonstration."
+    }
+  ]
+},
   "Hosmony RSE Atlas": {
     "slug": "hosmony-rse-atlas",
     "context": "WEB MAPPING / SUSTAINABILITY",

@@ -8,7 +8,7 @@ import Pro4 from "../images/Pro4.webp";
 import Pro5 from "../images/Pro5.webp";
 import Pro6 from "../images/Pro6.webp";
 import Pro7 from "../images/Pro7.webp";
-import Pro8 from "../images/Pro8.webp";
+import karamaImage from "../images/al-karama/home-desktop.webp";
 import Pro9 from "../images/Pro9.webp";
 import Pro10 from "../images/Pro10.webp";
 
@@ -57,8 +57,9 @@ const projectData = [
   {
     title: "Al Karama",
     link: "https://github.com/Hamzakiry/al-karama",
-    thumbnail: Pro8,
-    description: "A project related to Al Karama with practical web features.",
+    thumbnail: karamaImage,
+    technologies: ["HTML", "CSS", "JavaScript", "PHP", "SQLite"],
+    description: "School presentation website with classes, activities, a photo gallery and pre-enrolment without an account. Two-month internship project, improved in December 2026.",
   },
   {
     title: "Hosmony RSE Atlas",
