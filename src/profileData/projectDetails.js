@@ -163,41 +163,43 @@ export const projectDetails = {
   },
   "Face Recognition Kotlin": {
   "slug": "face-recognition-kotlin",
-  "context": "ACADEMIC PROJECT / 2025 / ANDROID COMPUTER VISION",
-  "goal": "Explore a mobile workflow for enrolling a face and comparing a camera observation with locally stored profiles, using a face-processing SDK.",
+  "context": "ACADEMIC PROJECT / 2025 · ANDROID IMPROVEMENTS / DECEMBER 2026",
+  "goal": "Build a clearer Android face-comparison workflow with locally encrypted profiles and explicit decision states, using a third-party SDK.",
   "features": [
-    "Enrol a face from an imported image, extract its template through FaceSDK and store the profile locally with SQLite.",
-    "Process camera frames, detect faces and check the SDK liveness score before comparing templates.",
-    "Compare the observed face with enrolled profiles and display the matched profile, similarity, liveness and pose values when thresholds are met.",
-    "Configure camera and decision thresholds, remove a profile or clear the local profile list."
+    "Import a single-face photo after consent, assign a profile alias and encrypt the cropped image and template with AES-GCM and Android Keystore.",
+    "Handle camera permission refusal, pause/resume and concurrent processing; display no face, multiple faces, insufficient liveness or unknown profile states.",
+    "Require three consecutive observations of the same matching profile and validate finite similarity and liveness thresholds between 0 and 1.",
+    "Confirm deletion, migrate existing profiles without destructive upgrades and provide a scrolling result screen with scores and per-frame processing time."
   ],
   "flow": [
-    "Kotlin / Android camera",
-    "FaceSDK / Detection and liveness",
-    "Template extraction / Similarity",
-    "SQLite / Enrolled profiles"
+    "Consent / Photo import",
+    "FaceSDK / Camera processing",
+    "Thresholds / Three observations",
+    "AES-GCM / Android Keystore / SQLite"
   ],
-  "learning": "Practise native Android development, camera permissions and lifecycle handling, SDK integration, local persistence and threshold-based decisions. Distinguish face detection, template comparison and liveness instead of presenting them as a single accuracy score.",
-  "scope": "Academic SDK integration project from 2025. The recognition engine is supplied by FaceSDK; training a proprietary biometric model is not claimed. Upstream accuracy, latency and certification claims have not been independently measured here. The existing portfolio visual is retained as an illustration, not as proof of a new application run.",
+  "learning": "Practise Android lifecycle handling, background image processing, encrypted local persistence, migration testing and separation of SDK scores from measured biometric performance.",
+  "scope": "Academic project from 2025, improved in December 2026. FaceSDK supplies the biometric engine. Compilation, four decision tests, three Android storage tests and three evaluation-tool tests passed. Real-camera recognition and SDK activation still require validation on a compatible ARM phone; no accuracy or full latency benchmark is claimed. Existing interface images remain illustrations.",
   "contributions": [
-    "Integrate face-processing SDK calls into a Kotlin Android workflow.",
-    "Connect image enrolment and camera comparison to locally stored profiles.",
-    "Expose settings, result views and deletion controls in the mobile interface."
+    "Implement explicit decision logic, safe threshold parsing and consecutive-match confirmation.",
+    "Add encrypted profile storage, transactional migration and confirmed deletion.",
+    "Write focused Kotlin, Android Keystore/SQLite and Python evaluation tests; document device-validation limits."
   ],
   "improvements": [
-    "Evaluate genuine and impostor comparisons with consenting participants; report false acceptance and false rejection at several thresholds.",
-    "Measure detection, liveness and comparison latency on identified Android devices, including difficult lighting and head poses.",
-    "Test camera permission refusal, empty enrolment, unknown faces, rotation and application pause/resume.",
-    "Review profile storage and backup behaviour, add explicit consent and a clear deletion flow before using real biometric data.",
-    "Document SDK origin, licence and activation requirements; capture the running app on a test device without publishing face templates or personal profiles."
+    "Validate camera behaviour and SDK activation on an ARM phone, including permission refusal, lighting, glasses and pause/resume.",
+    "Collect private trials with consenting participants and separate threshold tuning from final evaluation; report FAR and FRR using the supplied CSV analysis tool.",
+    "Capture the running improved app on a test phone without exposing personal profiles or biometric templates."
   ],
   "technologies": [
     "Kotlin",
     "Android",
     "FaceSDK",
-    "Camera",
-    "SQLite"
-  ],
+    "SQLite",
+    "Android Keystore",
+    "AES-GCM",
+    "JUnit",
+    "Python"
+  ]
+,
   "previewKind": "visuals",
   "previewMobile": faceMobile,
   "previewAlt": "Explanatory diagram of image enrolment, camera face processing and local template comparison",

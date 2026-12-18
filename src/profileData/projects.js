@@ -52,7 +52,7 @@ const projectData = [
     link: "https://github.com/Hamzakiry/FaceRecognition-kotlin",
     thumbnail: faceWorkflow,
     technologies: ["Kotlin", "Android", "FaceSDK", "SQLite"],
-    description: "Android computer-vision integration project: enrol faces, compare camera observations with local profiles and configure liveness and similarity thresholds using FaceSDK.",
+    description: "Android face-comparison app with encrypted local profiles, three-observation confirmation and tested storage migration. Academic project from 2025, improved in December 2026.",
   },
   {
     title: "Al Karama",
