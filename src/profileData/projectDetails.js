@@ -1,3 +1,4 @@
+import faceResult from "../images/face-recognition-kotlin/app-result.png";
 import faceExisting from "../images/face-recognition-kotlin/app-settings.png";
 import odooSpecification from "../images/odoo-quotation/production-specification.webp";
 import odooManufacturing from "../images/odoo-quotation/manufacturing-order.webp";
@@ -177,16 +178,16 @@ export const projectDetails = {
     "AES-GCM / Android Keystore / SQLite"
   ],
   "learning": "Practise Android lifecycle handling, background image processing, encrypted local persistence, migration testing and separation of SDK scores from measured biometric performance.",
-  "scope": "Academic project from 2025, improved in December 2026. FaceSDK supplies the biometric engine. Compilation, four decision tests, three Android storage tests and three evaluation-tool tests passed. Real-camera recognition and SDK activation still require validation on a compatible ARM phone; no accuracy or full latency benchmark is claimed. The screenshots show the improved application running on an Android 16 emulator with the native SDK unavailable.",
+  "scope": "Academic project from 2025, improved in December 2026. FaceSDK supplies the biometric engine. Compilation, four decision tests, three Android storage tests and three evaluation-tool tests passed. The author supplied real phone screenshots showing an enrolled profile and a camera match. This demonstrates one successful run, not a biometric accuracy benchmark or validation across devices and conditions.",
   "contributions": [
     "Implement explicit decision logic, safe threshold parsing and consecutive-match confirmation.",
     "Add encrypted profile storage, transactional migration and confirmed deletion.",
     "Write focused Kotlin, Android Keystore/SQLite and Python evaluation tests; document device-validation limits."
   ],
   "improvements": [
-    "Validate camera behaviour and SDK activation on an ARM phone, including permission refusal, lighting, glasses and pause/resume.",
+    "Extend phone testing across permission refusal, lighting, glasses, unknown faces and pause/resume.",
     "Collect private trials with consenting participants and separate threshold tuning from final evaluation; report FAR and FRR using the supplied CSV analysis tool.",
-    "Complete camera recognition trials and capture their actual results on a compatible test phone, without exposing personal profiles or biometric templates."
+    "Document the phone model and Android version, then measure complete recognition latency across repeated trials."
   ],
   "technologies": [
     "Kotlin",
@@ -200,15 +201,22 @@ export const projectDetails = {
   ]
 ,
   "previewPortrait": true,
-  "previewAlt": "Real Android screenshot of the improved app home screen with disabled face operations and an SDK compatibility warning",
-  "previewCaption": "Actual screenshot captured on an Android 16 emulator in December 2026. This device cannot load the native SDK, so face operations are visibly disabled; settings remain accessible.",
+  "previewAlt": "Real phone screenshot of the improved application home screen with enrolment and comparison enabled and one saved profile",
+  "previewCaption": "Original phone screenshot supplied by the project author in December 2026: one enrolled profile and active enrolment, comparison and settings controls.",
   "screenshots": [
+    {
+      "src": faceResult,
+      "portrait": true,
+      "title": "Camera recognition on the author’s phone",
+      "alt": "Real phone screenshot showing the enrolled face, the camera face and a matched profile, with similarity, liveness and processing time",
+      "caption": "Original phone screenshot supplied by the author: a successful comparison in this trial. Similarity 0.917 and liveness 0.818 are SDK scores; 576 ms is the displayed processing time for this observation, not an overall benchmark."
+    },
     {
       "src": faceExisting,
       "portrait": true,
       "title": "Application settings on Android",
       "alt": "Real screenshot of camera lens, liveness level and similarity threshold settings in the improved Android application",
-      "caption": "Actual Android 16 emulator capture of the improved application. The displayed thresholds are configuration values, not accuracy measurements."
+      "caption": "Original phone screenshot supplied by the author. The displayed liveness and similarity thresholds are configuration values, not measured accuracy."
     }
   ]
 },
