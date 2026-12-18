@@ -1,5 +1,5 @@
 import faceMobile from "../images/face-recognition-kotlin/workflow-mobile.svg";
-import faceExisting from "../images/face-recognition-kotlin/existing-interface-visual.webp";
+import faceExisting from "../images/face-recognition-kotlin/profile-protection.svg";
 import odooSpecification from "../images/odoo-quotation/production-specification.webp";
 import odooManufacturing from "../images/odoo-quotation/manufacturing-order.webp";
 import odooArchitecture from "../images/odoo-quotation/architecture.svg";
@@ -207,9 +207,9 @@ export const projectDetails = {
   "screenshots": [
     {
       "src": faceExisting,
-      "title": "Existing mobile interface visual",
-      "alt": "Existing portfolio illustration showing enrolment, recognition results and threshold settings",
-      "caption": "Original portfolio visual retained at higher resolution. It illustrates the interface; displayed scores are not validated benchmark results."
+      "title": "Profile protection and decision workflow",
+      "alt": "Explanatory diagram of consent, three-observation comparison and encrypted local profile storage",
+      "caption": "Diagram based on the improved code, with completed technical tests and remaining phone validation. This is not an application screenshot."
     }
   ]
 },
