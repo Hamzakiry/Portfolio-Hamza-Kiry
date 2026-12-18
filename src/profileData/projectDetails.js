@@ -1,3 +1,5 @@
+import faceMobile from "../images/face-recognition-kotlin/workflow-mobile.svg";
+import faceExisting from "../images/face-recognition-kotlin/existing-interface-visual.webp";
 import odooSpecification from "../images/odoo-quotation/production-specification.webp";
 import odooManufacturing from "../images/odoo-quotation/manufacturing-order.webp";
 import odooArchitecture from "../images/odoo-quotation/architecture.svg";
@@ -160,26 +162,55 @@ export const projectDetails = {
     ]
   },
   "Face Recognition Kotlin": {
-    "slug": "face-recognition-kotlin",
-    "context": "ANDROID / COMPUTER VISION",
-    "goal": "Explore face recognition and liveness detection in a native Android application.",
-    "features": [
-      "Integrate face recognition and liveness detection capabilities on Android.",
-      "Connect Kotlin application code with the face-processing SDK described in the repository."
-    ],
-    "flow": [
-      "Android interface",
-      "Kotlin",
-      "Face-processing SDK",
-      "Recognition / liveness"
-    ],
-    "learning": "Understand mobile SDK integration and the distinction between face detection, recognition and liveness.",
-    "scope": "SDK integration project. Accuracy, latency and compliance claims in upstream documentation are not independently validated here.",
-    "technologies": [
-      "Kotlin",
-      "Android"
-    ]
-  },
+  "slug": "face-recognition-kotlin",
+  "context": "ACADEMIC PROJECT / 2025 / ANDROID COMPUTER VISION",
+  "goal": "Explore a mobile workflow for enrolling a face and comparing a camera observation with locally stored profiles, using a face-processing SDK.",
+  "features": [
+    "Enrol a face from an imported image, extract its template through FaceSDK and store the profile locally with SQLite.",
+    "Process camera frames, detect faces and check the SDK liveness score before comparing templates.",
+    "Compare the observed face with enrolled profiles and display the matched profile, similarity, liveness and pose values when thresholds are met.",
+    "Configure camera and decision thresholds, remove a profile or clear the local profile list."
+  ],
+  "flow": [
+    "Kotlin / Android camera",
+    "FaceSDK / Detection and liveness",
+    "Template extraction / Similarity",
+    "SQLite / Enrolled profiles"
+  ],
+  "learning": "Practise native Android development, camera permissions and lifecycle handling, SDK integration, local persistence and threshold-based decisions. Distinguish face detection, template comparison and liveness instead of presenting them as a single accuracy score.",
+  "scope": "Academic SDK integration project from 2025. The recognition engine is supplied by FaceSDK; training a proprietary biometric model is not claimed. Upstream accuracy, latency and certification claims have not been independently measured here. The existing portfolio visual is retained as an illustration, not as proof of a new application run.",
+  "contributions": [
+    "Integrate face-processing SDK calls into a Kotlin Android workflow.",
+    "Connect image enrolment and camera comparison to locally stored profiles.",
+    "Expose settings, result views and deletion controls in the mobile interface."
+  ],
+  "improvements": [
+    "Evaluate genuine and impostor comparisons with consenting participants; report false acceptance and false rejection at several thresholds.",
+    "Measure detection, liveness and comparison latency on identified Android devices, including difficult lighting and head poses.",
+    "Test camera permission refusal, empty enrolment, unknown faces, rotation and application pause/resume.",
+    "Review profile storage and backup behaviour, add explicit consent and a clear deletion flow before using real biometric data.",
+    "Document SDK origin, licence and activation requirements; capture the running app on a test device without publishing face templates or personal profiles."
+  ],
+  "technologies": [
+    "Kotlin",
+    "Android",
+    "FaceSDK",
+    "Camera",
+    "SQLite"
+  ],
+  "previewKind": "visuals",
+  "previewMobile": faceMobile,
+  "previewAlt": "Explanatory diagram of image enrolment, camera face processing and local template comparison",
+  "previewCaption": "New explanatory diagram based on the repository code. It is not an application screenshot and contains no measured accuracy result.",
+  "screenshots": [
+    {
+      "src": faceExisting,
+      "title": "Existing mobile interface visual",
+      "alt": "Existing portfolio illustration showing enrolment, recognition results and threshold settings",
+      "caption": "Original portfolio visual retained at higher resolution. It illustrates the interface; displayed scores are not validated benchmark results."
+    }
+  ]
+},
   "Al Karama": {
   "slug": "al-karama",
   "context": "TWO-MONTH INTERNSHIP / SCHOOL WEBSITE · IMPROVED IN DECEMBER 2026",

@@ -35,7 +35,7 @@ export default function ProjectDetail() {
       </section>
       <section className="project-detail-section" aria-labelledby="project-learning">
         <span className="eyebrow">03 / <Text value="DELIVERY & LEARNING"/></span><h2 id="project-learning"><Text value="Technical practice and scope"/></h2>
-        <p><Text value={details.learning}/></p>{details.contributions && <><h3><Text value="My contribution"/></h3><ul className="project-feature-list">{details.contributions.map(item => <li key={item}><Text value={item}/></li>)}</ul></>}<p className="project-scope-note"><Text value={details.scope}/></p>
+        <p><Text value={details.learning}/></p>{details.contributions && <><h3><Text value="My contribution"/></h3><ul className="project-feature-list">{details.contributions.map(item => <li key={item}><Text value={item}/></li>)}</ul></>}<p className="project-scope-note"><Text value={details.scope}/></p>{details.improvements && <><h3><Text value="Recommended next steps"/></h3><ul className="project-feature-list">{details.improvements.map(item => <li key={item}><Text value={item}/></li>)}</ul></>}
       </section>
       <section className="project-detail-section" aria-labelledby="project-preview">
         <span className="eyebrow">04 / <Text value={!!details.previewKind ? "PROJECT VISUALS" : "PROJECT SCREENSHOTS"}/></span><h2 id="project-preview"><Text value={!!details.previewKind ? "Project visuals" : "Project preview"}/></h2>
