@@ -373,3 +373,6 @@ a, button { -webkit-tap-highlight-color:transparent; }
 @media(max-width:1000px){.hero-copy .hero-portrait-frame{flex-basis:140px;width:140px;min-height:255px}.hero-copy .hero-portrait{min-height:255px}.hero-copy .hero-profile-details h1{font-size:30px}}
 @media(max-width:760px){.hero-copy .hero-portrait-frame{flex-basis:170px;width:170px;min-height:260px}.hero-copy .hero-portrait{min-height:260px}.hero-copy .hero-profile-details h1{font-size:36px}}
 @media(max-width:400px){.hero-copy .hero-portrait-frame{flex-basis:122px;width:122px;min-height:245px}.hero-copy .hero-portrait{min-height:245px}.hero-copy .hero-profile-details h1{font-size:26px}.hero-copy .hero-profile-details h1 .hero-specialty{font-size:16px}}
+
+/* Preserve readable, uncropped Android screenshots. */
+.project-evidence-grid .evidence-mobile img{max-height:720px;object-fit:contain;background:#1b1b1f}

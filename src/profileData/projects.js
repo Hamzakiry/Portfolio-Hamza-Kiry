@@ -7,7 +7,7 @@ import flightImage from "../images/nador-flight-monitor/live-desktop.webp";
 import Pro4 from "../images/Pro4.webp";
 import Pro5 from "../images/Pro5.webp";
 import houseImage from "../images/house-price-prediction/interface-1440.webp";
-import faceWorkflow from "../images/face-recognition-kotlin/workflow.svg";
+import faceWorkflow from "../images/face-recognition-kotlin/app-home.png";
 import karamaImage from "../images/al-karama/home-desktop.webp";
 import Pro9 from "../images/Pro9.webp";
 import odooDashboard from "../images/odoo-quotation/estimation-dashboard.webp";

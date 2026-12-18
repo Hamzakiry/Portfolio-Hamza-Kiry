@@ -37,6 +37,7 @@ require.extensions[".webp"] = (module, filename) => {
   if (!value) throw new Error(`Missing built image: ${filename}`);
   module.exports = value;
 };
+require.extensions[".png"] = require.extensions[".webp"];
 const React = require("react");
 const { renderToString } = require("react-dom/server");
 const { MemoryRouter } = require("react-router-dom");
