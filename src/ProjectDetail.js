@@ -35,12 +35,12 @@ export default function ProjectDetail() {
       </section>
       <section className="project-detail-section" aria-labelledby="project-learning">
         <span className="eyebrow">03 / <Text value="DELIVERY & LEARNING"/></span><h2 id="project-learning"><Text value="Technical practice and scope"/></h2>
-        <p><Text value={details.learning}/></p><p className="project-scope-note"><Text value={details.scope}/></p>
+        <p><Text value={details.learning}/></p>{details.contributions && <><h3><Text value="My contribution"/></h3><ul className="project-feature-list">{details.contributions.map(item => <li key={item}><Text value={item}/></li>)}</ul></>}<p className="project-scope-note"><Text value={details.scope}/></p>
       </section>
       <section className="project-detail-section" aria-labelledby="project-preview">
-        <span className="eyebrow">04 / <Text value="PROJECT SCREENSHOTS"/></span><h2 id="project-preview"><Text value="Project preview"/></h2>
+        <span className="eyebrow">04 / <Text value={!!details.previewKind ? "PROJECT VISUALS" : "PROJECT SCREENSHOTS"}/></span><h2 id="project-preview"><Text value={!!details.previewKind ? "Project visuals" : "Project preview"}/></h2>
         <div className="project-evidence-grid"><figure className="evidence-wide">
-          <a href={project.thumbnail} target="_blank" rel="noopener noreferrer" aria-label={t("Open full-resolution image")+': '+t(project.title)}><img src={project.thumbnail} alt={t(project.title)} loading="lazy" decoding="async"/></a>
+          <a href={project.thumbnail} target="_blank" rel="noopener noreferrer" aria-label={t("Open full-resolution image")+': '+t(project.title)}><picture>{details.previewMobile && <source media="(max-width: 700px)" srcSet={details.previewMobile}/>}<img src={project.thumbnail} alt={t(details.previewAlt || project.title)} loading="lazy" decoding="async"/></picture></a>
           <figcaption><h3><Text value={project.title}/></h3><p><Text value={details.previewCaption || "Existing portfolio visual. Open the image at full resolution."}/></p><a href={project.thumbnail} target="_blank" rel="noopener noreferrer"><Text value="Open full-resolution image"/><ArrowUpRight size={14}/></a></figcaption>
         </figure>{details.screenshots?.map(shot => <figure key={shot.src} className={shot.portrait ? "evidence-mobile" : undefined}>
           <a href={shot.src} target="_blank" rel="noopener noreferrer" aria-label={t("Open full-resolution image")+': '+t(shot.title)}><img src={shot.src} alt={t(shot.alt)} loading="lazy" decoding="async"/></a>

@@ -1,3 +1,6 @@
+import odooSpecification from "../images/odoo-quotation/production-specification.webp";
+import odooManufacturing from "../images/odoo-quotation/manufacturing-order.webp";
+import odooArchitecture from "../images/odoo-quotation/architecture.svg";
 import houseMobile from "../images/house-price-prediction/interface-390.webp";
 import karamaMobile from "../images/al-karama/home-mobile.webp";
 import karamaServices from "../images/al-karama/services-desktop.webp";
@@ -8,23 +11,63 @@ import flightWorld from "../images/nador-flight-monitor/live-world.webp";
 // Case-study summaries based on the linked public repositories.
 export const projectDetails = {
   "Intelligent Quotation with Odoo 17 & Local AI": {
-    "slug": "intelligent-quotation-odoo",
-    "context": "ASSISTANT ENGINEER INTERNSHIP / ERP & AI",
-    "goal": "Connect customer needs to an assisted quotation workflow in Odoo, from CRM to manufacturing, delivery and invoicing.",
-    "features": [
-      "Analyze a free-text brief, classify the project and extract quantities, dimensions and materials.",
-      "Suggest materials, retrieve similar projects and estimate costs using history or fallback business rules.",
-      "Connect a custom Odoo module to a FastAPI service, Ollama and ChromaDB in Docker."
-    ],
-    "flow": [
-      "Odoo 17 / CRM",
-      "FastAPI / Python",
-      "Ollama / ChromaDB",
-      "PostgreSQL / Docker"
-    ],
-    "learning": "Explore ERP integration, API boundaries, local AI and containerized services within an operational workflow.",
-    "scope": "The public repository uses synthetic demonstration data. AI estimates require human validation; private customer records are excluded."
-  },
+  "slug": "intelligent-quotation-odoo",
+  "context": "MEDIA TELECOM / TWO-MONTH ASSISTANT ENGINEER INTERNSHIP / 2026",
+  "goal": "Help a visual-communication business turn a written customer brief into a quotation proposal that a sales user can review and complete in Odoo.",
+  "features": [
+    "Structure a free-text brief into useful information: project type, quantities, dimensions, materials and constraints.",
+    "Retrieve similar projects with ChromaDB and enrich analysis with a local Ollama model.",
+    "Prepare cost, price, margin and risk estimates using project history or fallback business rules.",
+    "Keep the sales user in control: review the proposal, adjust the estimate and finalise the quotation before sending it."
+  ],
+  "flow": [
+    "Odoo 17 / Business interface",
+    "FastAPI / Classification and extraction",
+    "Ollama / ChromaDB retrieval",
+    "PostgreSQL / Docker services"
+  ],
+  "learning": "Connect an ERP module to a Python API, separate business orchestration from AI processing, structure data exchanges and keep human review within the workflow. The project combines software development, NLP/RAG and decision support.",
+  "scope": "Internship project at MEDIA TELECOM, July–September 2026, lasting two months. Estimates require human validation. The screenshots come from existing project materials and show their displayed scenarios; figures are not measured business gains. Private customer details are excluded from the selected images. No new application execution or production deployment is claimed.",
+  "contributions": [
+    "Develop the Odoo module and business dashboards with OWL and Chart.js.",
+    "Integrate the FastAPI service for analysis, retrieval and quotation assistance.",
+    "Containerise the services with Docker, use PostgreSQL and prepare automated tests."
+  ],
+  "technologies": [
+    "Odoo 17",
+    "Python",
+    "FastAPI",
+    "NLP / RAG",
+    "Ollama",
+    "ChromaDB",
+    "PostgreSQL",
+    "Docker",
+    "OWL / Chart.js"
+  ],
+  "previewKind": "visuals",
+  "previewAlt": "Odoo AI estimation dashboard with risk distribution and quotation indicators",
+  "previewCaption": "Existing application screenshot: overview of AI-assisted estimates and risk distribution. Visible figures belong to the displayed scenario and are not project performance claims.",
+  "screenshots": [
+    {
+      "src": odooSpecification,
+      "title": "From requirements to production specifications",
+      "alt": "Odoo production specification tab with dimensions, materials and validation checkboxes",
+      "caption": "Existing project screenshot showing technical specifications and validation before production. Contact fields shown in this image are empty."
+    },
+    {
+      "src": odooManufacturing,
+      "title": "Link to a manufacturing order",
+      "alt": "Odoo manufacturing order for a test product, linked to an AI estimate",
+      "caption": "Existing screenshot of a test scenario linking the estimate to Odoo manufacturing. The order is confirmed; this image does not establish completed production."
+    },
+    {
+      "src": odooArchitecture,
+      "title": "ERP and local AI architecture",
+      "alt": "Explanatory architecture diagram connecting Odoo 17, FastAPI, PostgreSQL, Ollama and ChromaDB",
+      "caption": "The Odoo module orchestrates calls to the Python service. AI processing and document retrieval are kept outside the ERP module. This is an architecture diagram."
+    }
+  ]
+},
   "Python Invaders Game": {
     "slug": "python-invaders",
     "context": "GAME DEVELOPMENT / PYTHON",

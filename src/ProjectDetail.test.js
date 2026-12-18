@@ -15,7 +15,7 @@ test.each(products.filter(project => project.details))('renders a complete case 
   expect(screen.getByRole('link', {name:'View GitHub repository'})).toHaveAttribute('href',project.link);
   expect(document.querySelectorAll('.project-detail-section')).toHaveLength(4);
   expect(document.querySelectorAll('.architecture-flow li').length).toBeGreaterThan(2);
-  expect(screen.getByRole('img', {name:project.title})).toHaveAttribute('src',project.thumbnail);
+  expect(screen.getByRole('img', {name:project.details.previewAlt || project.title})).toHaveAttribute('src',project.thumbnail);
   fireEvent.click(screen.getByRole('button', {name:'Français'}));
   expect(screen.getByRole('heading', {name:'Objectif du projet'})).toBeInTheDocument();
   expect(screen.queryByText(project.details.goal)).not.toBeInTheDocument();

@@ -10,16 +10,16 @@ import houseImage from "../images/house-price-prediction/interface-1440.webp";
 import Pro7 from "../images/Pro7.webp";
 import karamaImage from "../images/al-karama/home-desktop.webp";
 import Pro9 from "../images/Pro9.webp";
-import Pro10 from "../images/Pro10.webp";
+import odooDashboard from "../images/odoo-quotation/estimation-dashboard.webp";
 
 const projectData = [
   {
     title: "Intelligent Quotation with Odoo 17 & Local AI",
     link: "https://github.com/Hamzakiry/S1_Docker_Setup_et_Audit_Donnees",
-    thumbnail: Pro10,
-    technologies: ["Odoo 17", "FastAPI", "Docker", "PostgreSQL", "Ollama"],
+    thumbnail: odooDashboard,
+    technologies: ["Odoo 17", "Python", "FastAPI", "RAG", "Docker"],
     description:
-      "Assistant engineer internship project covering the complete CRM workflow: AI-assisted needs analysis, cost estimation, quotation, manufacturing, delivery, and invoicing with Odoo 17, FastAPI, Docker, PostgreSQL, and Ollama.",
+      "Two-month assistant engineer internship project: connect Odoo 17 to a local AI service to structure customer requirements, retrieve similar projects and prepare quotations with human validation.",
   },
   {
     title: "Python Invaders Game",
