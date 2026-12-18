@@ -6,7 +6,7 @@ import Pro2 from "../images/Pro2.webp";
 import flightImage from "../images/nador-flight-monitor/live-desktop.webp";
 import Pro4 from "../images/Pro4.webp";
 import Pro5 from "../images/Pro5.webp";
-import Pro6 from "../images/Pro6.webp";
+import houseImage from "../images/house-price-prediction/interface-1440.webp";
 import Pro7 from "../images/Pro7.webp";
 import karamaImage from "../images/al-karama/home-desktop.webp";
 import Pro9 from "../images/Pro9.webp";
@@ -77,10 +77,10 @@ const projectData = [
 },
 {
   title: "House Price Prediction using Machine Learning",
-  thumbnail: Pro6,
-  technologies: ["Python", "Pandas", "scikit-learn"],
+  thumbnail: houseImage,
+  technologies: ["Python", "Pandas", "scikit-learn", "Streamlit"],
   description:
-    "A machine learning project for predicting house prices using data preprocessing, exploratory data analysis, regression models, and performance evaluation.",
+    "Academic housing-price regression project with a reproducible training pipeline, model comparison and a Streamlit interface. Original 2025 notebook preserved; improvements added in December 2026.",
   link: "https://github.com/Hamzakiry/-House-Price-Prediction-using-Machine-Learning",
 }
 ];

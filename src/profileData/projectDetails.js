@@ -1,3 +1,4 @@
+import houseMobile from "../images/house-price-prediction/interface-390.webp";
 import karamaMobile from "../images/al-karama/home-mobile.webp";
 import karamaServices from "../images/al-karama/services-desktop.webp";
 import karamaRegistration from "../images/al-karama/preinscription-desktop.webp";
@@ -235,30 +236,42 @@ export const projectDetails = {
     ]
   },
   "House Price Prediction using Machine Learning": {
-    "slug": "house-price-prediction",
-    "context": "MACHINE LEARNING / REGRESSION",
-    "goal": "Estimate house prices from property features and compare regression approaches.",
-    "features": [
-      "Clean housing data, explore variables and select features.",
-      "Train and compare Linear, Ridge and Lasso regression models.",
-      "Evaluate predictions with R², MSE and RMSE and visualize results."
-    ],
-    "flow": [
-      "Housing dataset",
-      "Pandas / preprocessing",
-      "scikit-learn / regression",
-      "Evaluation / Matplotlib"
-    ],
-    "learning": "Understand the full regression workflow and compare models using explicit evaluation metrics.",
-    "scope": "A learning notebook project. No unverified accuracy score or production property valuation is presented.",
-    "technologies": [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "scikit-learn",
-      "Matplotlib"
-    ]
-  },
+  "slug": "house-price-prediction",
+  "context": "ACADEMIC PROJECT / 2025 · METHODOLOGY IMPROVED IN DECEMBER 2026",
+  "goal": "Study how property features relate to prices, compare regression models and explain their prediction errors through a reproducible educational workflow.",
+  "features": [
+    "Validate the CSV schema, count excluded rows and keep preprocessing inside scikit-learn pipelines.",
+    "Compare Linear Regression, Ridge and Random Forest using cross-validation on training data; reserve a separate test set.",
+    "Evaluate the selected model against a median-price baseline using MAE, RMSE and R², with observed-versus-predicted and residual charts.",
+    "Use Streamlit to import an authorised CSV, inspect results, export a report and try an educational estimate."
+  ],
+  "flow": [
+    "CSV / Schema validation",
+    "Train/test split / Grouped addresses",
+    "Pipelines / Cross-validation",
+    "Test metrics / Streamlit"
+  ],
+  "learning": "Practise missing-value handling, categorical encoding, data-leakage prevention, model selection and error analysis. Technical checks cover invalid data, training, missing values and an unseen city.",
+  "scope": "Academic project from 2025, improved in December 2026. The original house.csv/data.csv file, its source and currency are missing from the repository. New performance on real data remains unverified. Synthetic fixtures are used only for technical tests. No current-market valuation or production deployment is claimed.",
+  "previewCaption": "Real screenshot of the Streamlit import interface. No new model score is displayed without the original dataset.",
+  "technologies": [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "scikit-learn",
+    "Matplotlib",
+    "Streamlit"
+  ],
+  "screenshots": [
+    {
+      "src": houseMobile,
+      "title": "A readable mobile interface",
+      "alt": "House Price Prediction import interface on a mobile screen",
+      "caption": "Real mobile screenshot presenting the data import and evaluation workflow. No synthetic performance is presented.",
+      "portrait": true
+    }
+  ]
+},
   "Atelier Stock — SAP CAP": {
     "slug": "atelier-stock-sap-cap",
     "context": "PERSONAL SAP PROJECT / STOCK MANAGEMENT / 2026",
