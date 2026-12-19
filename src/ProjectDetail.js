@@ -1,3 +1,4 @@
+import StockExample from "./components/StockExample";
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -24,6 +25,7 @@ export default function ProjectDetail() {
         {project.liveLink && <a href={project.liveLink} className="primary-button" target="_blank" rel="noopener noreferrer"><Text value="Try the demo"/><ArrowUpRight size={17}/></a>}
         <a href={project.link} className="primary-button" target="_blank" rel="noopener noreferrer"><Text value="View GitHub repository"/><ArrowUpRight size={17}/></a>
       </header>
+      {slug === "atelier-stock-sap-cap" && <StockExample/>}
       <section className="project-detail-section" aria-labelledby="project-goal">
         <span className="eyebrow">01 / <Text value="BUSINESS GOAL"/></span><h2 id="project-goal"><Text value="Project purpose"/></h2>
         <p><Text value={details.goal}/></p>

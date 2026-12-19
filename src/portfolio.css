@@ -376,3 +376,18 @@ a, button { -webkit-tap-highlight-color:transparent; }
 
 /* Preserve readable, uncropped Android screenshots. */
 .project-evidence-grid .evidence-mobile img{max-height:720px;object-fit:contain;background:#1b1b1f}
+.stock-example {margin-top:32px;padding:clamp(16px,3vw,32px);border:1px solid var(--line);border-radius:18px;background:var(--panel);display:grid;grid-template-columns:1fr 1.2fr;gap:32px;align-items:center}
+.stock-example h2 {font-size:clamp(22px,2vw,28px);line-height:1.2;margin:14px 0}
+.stock-example p,.stock-example figcaption {font-size:14px;color:var(--muted);line-height:1.65}
+.stock-example label,.stock-row {display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:18px;font-size:14px}
+.stock-example strong,.stock-row b {color:var(--mint)}
+.stock-example input {width:100%;accent-color:var(--mint);cursor:pointer;height:30px}
+.stock-row div {width:100%;border-radius:6px;background:#889aad40;overflow:hidden}
+.stock-row i {display:block;height:7px;background:var(--mint)}
+.stock-row:last-child i {background:#81c7fa}
+.stock-example figure {margin:0;min-width:0}
+.stock-example img {width:100%;border-radius:10px}
+.stock-example figcaption {margin-top:10px;font-size:13px}
+@media(max-width:850px){.stock-example{grid-template-columns:1fr;gap:22px}}
+.project-detail-header .primary-button + .primary-button {margin-inline-start:12px}
+@media(max-width:560px){.project-detail-header .primary-button + .primary-button {display:flex;width:fit-content;margin:12px 0 0}}

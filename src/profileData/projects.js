@@ -1,4 +1,4 @@
-import stockImage from "../images/atelier-stock-sap-cap/dashboard.webp";
+import stockImage from "../images/atelier-stock-sap-cap/graphs.png";
 import { projectDetails } from "./projectDetails";
 import sapIncidentImage from "../images/sap-incident-management/incidents-list.webp";
 import Pro1 from "../images/Pro1.webp";
@@ -104,8 +104,9 @@ products.unshift({
   title: "Atelier Stock — SAP CAP",
   link: "https://github.com/Hamzakiry/atelier-stock-sap-cap",
   thumbnail: stockImage,
+  liveLink: "https://atelier-stock-sap-cap.netlify.app/",
   technologies: ["SAP CAP", "Node.js", "CDS", "OData V4", "SQLite", "PostgreSQL", "PWA"],
-  description: "Bilingual French/Arabic stock management for a pastry-supplies shop: batches, FEFO stock issues, stocktaking, roles, audit trails and backups. Built with SAP CAP and an installable web interface."
+  description: "I built a French and Arabic stock app with SAP CAP. It flags shortages and suggests which batches to use first based on expiry dates."
 });
 
 // Every gallery and homepage card opens its case study before the source repository.

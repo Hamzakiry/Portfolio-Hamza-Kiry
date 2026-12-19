@@ -1,3 +1,5 @@
+import stockHome from "../images/atelier-stock-sap-cap/dashboard.png";
+import stockArabic from "../images/atelier-stock-sap-cap/arshop.png";
 import shopShot from "../images/sneaks/shop.png";
 import detailShot from "../images/sneaks/detail.png";
 import faceResult from "../images/face-recognition-kotlin/app-result.png";
@@ -382,22 +384,42 @@ export const projectDetails = {
 },
   "Atelier Stock — SAP CAP": {
     "slug": "atelier-stock-sap-cap",
-    "context": "PERSONAL SAP PROJECT / STOCK MANAGEMENT / 2026",
-    "goal": "Make daily stock operations simple for a Moroccan pastry-supplies shop, with a clear French/Arabic interface and traceable quantities.",
+    "context": "PERSONAL PROJECT · SELF-DIRECTED SAP LEARNING · 2026",
+    "goal": "A pastry supply shop needs to know what to reorder and which batch to use first. I connected both decisions to the same stock records.",
     "features": [
-      "Model products, batches, suppliers and movements in CDS, exposed through read-only OData V4 projections and validated CAP actions.",
-      "Receive batches, propose FEFO stock issues, confirm without duplicate deductions and correct stock after a justified physical count.",
-      "Separate Viewer and Manager permissions, record movement authors and catalogue changes, and provide verified SQLite backup/restore tools.",
-      "Offer a responsive French/Arabic interface with right-to-left layout, four daily actions and an installable PWA; 14 automated scenarios pass."
+      "Compare quantities with reorder thresholds, keeping kilograms and individual items separate.",
+      "Apply first-expired, first-out (FEFO) to eligible batches and let the manager review the proposal.",
+      "Record the operator and reason for inventory corrections so discrepancies can be traced."
     ],
     "flow": [
-      "French / Arabic PWA",
-      "OData V4 / CAP / Node.js",
-      "CDS entities / transactions",
-      "SQLite locally / PostgreSQL web"
+      "French and Arabic PWA",
+      "OData V4 / SAP CAP",
+      "CDS model and transactions",
+      "SQLite / PostgreSQL"
     ],
-    "learning": "Practised CDS associations, service projections, CAP handlers, atomic transactions, authorization, persistent request deduplication and database migrations. The PostgreSQL web adapter and Netlify function were tested locally on a dedicated database.",
-    "scope": "Personal project with fictional public demonstration data. Real stock onboarding is pending. Hugging Face, Fiori Elements and SAP BTP deployment are not implemented in this application. Android installation uses a PWA, without an APK or Play Store release.",
-    "previewCaption": "Dashboard captured from the application using fictional test data. Product and client data from the shop are excluded from the public repository."
+    "learning": "As an AI and Big Data student, I wanted to understand how reliable business data is produced. I learned SAP Cloud Application Programming Model (CAP) independently by following a stock movement from the mobile screen to the database.",
+    "contributions": [
+      "Model products, suppliers, batches and movements in CDS and expose read-only views through OData V4.",
+      "Use a CAP transaction to update quantities and log the movement together. A persistent request ID prevents a second deduction on retry.",
+      "Adapt the mobile layout for right-to-left Arabic and enforce separate viewer and manager permissions."
+    ],
+    "scope": "22 automated tests passed locally, covering expiry, duplicate requests, permissions and recovery. The web demo uses fictional data on Netlify and PostgreSQL. SAP BTP deployment remains a future step.",
+    "previewAlt": "Stock charts by unit and reorder threshold",
+    "previewCaption": "Three of five products fall below their thresholds in this demo. The dashboard separates weights from unit counts.",
+    "screenshots": [
+      {
+        "src": stockHome,
+        "title": "Daily operations",
+        "alt": "French stock dashboard",
+        "caption": "Check, receive, issue or count stock from the home screen."
+      },
+      {
+        "src": stockArabic,
+        "portrait": true,
+        "title": "Arabic on mobile",
+        "alt": "Right-to-left mobile dashboard",
+        "caption": "The same actions and alerts are available in a right-to-left layout."
+      }
+    ]
   }
 };
