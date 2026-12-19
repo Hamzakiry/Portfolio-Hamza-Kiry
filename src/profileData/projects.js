@@ -104,7 +104,6 @@ products.unshift({
   title: "Atelier Stock — SAP CAP",
   link: "https://github.com/Hamzakiry/atelier-stock-sap-cap",
   thumbnail: stockImage,
-  liveLink: "https://atelier-stock-sap-cap.netlify.app/",
   technologies: ["SAP CAP", "Node.js", "CDS", "OData V4", "SQLite", "PostgreSQL", "PWA"],
   description: "I built a French and Arabic stock app with SAP CAP. It flags shortages and suggests which batches to use first based on expiry dates."
 });

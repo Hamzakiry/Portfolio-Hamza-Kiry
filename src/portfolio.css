@@ -391,3 +391,16 @@ a, button { -webkit-tap-highlight-color:transparent; }
 @media(max-width:850px){.stock-example{grid-template-columns:1fr;gap:22px}}
 .project-detail-header .primary-button + .primary-button {margin-inline-start:12px}
 @media(max-width:560px){.project-detail-header .primary-button + .primary-button {display:flex;width:fit-content;margin:12px 0 0}}
+.portfolio-demo {background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,3vw,32px);margin-top:24px}
+.portfolio-demo h2 {font-size:24px;line-height:1.25}
+.portfolio-demo p {color:var(--muted);font-size:14px;line-height:1.65;margin-top:12px}
+.portfolio-demo select,.portfolio-demo input {background:#10233b;color:white;width:min(100%,390px);padding:12px;border:1px solid #788ca3;border-radius:8px;margin:18px 0;font-size:16px}
+.portfolio-demo details {border-top:1px solid var(--line);padding:14px 0}
+.portfolio-demo summary {cursor:pointer;color:var(--mint)}
+.demo-pairs {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.demo-pairs button {color:inherit;text-align:left;cursor:pointer}
+.demo-pairs button:hover {color:var(--mint)}
+.demo-pairs img {width:100%;aspect-ratio:1.45;object-fit:contain;background:#e5ecf5;border-radius:12px;padding:8px}
+.demo-pairs strong,.demo-pairs small {display:block;margin-top:6px;font-size:14px}
+.demo-pairs small {color:var(--mint);font-size:12px}
+@media(max-width:720px){.demo-pairs{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -1,5 +1,6 @@
+import ProjectDemo from "./components/ProjectDemo";
 import StockExample from "./components/StockExample";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { Text, useLanguage } from "./i18n/Language";
@@ -10,6 +11,7 @@ import { products } from "./profileData/projects";
 export default function ProjectDetail() {
   const { slug } = useParams();
   const { t } = useLanguage();
+  const [demo,setDemo] = useState(null);
   const project = products.find(item => item.details?.slug === slug);
   useEffect(() => { window.scrollTo(0, 0); }, [slug]);
   const details = project?.details;
@@ -22,9 +24,10 @@ export default function ProjectDetail() {
         <p className="project-context"><Text value={details.context}/></p>
         <p><Text value={project.description}/></p>
         {project.technologies?.length > 0 && <ul className="project-tags" aria-label={t("Technologies")}>{project.technologies.map(tech => <li key={tech}>{tech}</li>)}</ul>}
-        {project.liveLink && <a href={project.liveLink} className="primary-button" target="_blank" rel="noopener noreferrer"><Text value="Try the demo"/><ArrowUpRight size={17}/></a>}
+        {["sneaks","flight-radar-analytics"].includes(slug) && <button className="primary-button" aria-expanded={demo===slug} aria-controls="project-demo" onClick={()=>setDemo(demo===slug ? null : slug)}><Text value={demo===slug ? "Close demo" : "Try the demo"}/></button>}
         <a href={project.link} className="primary-button" target="_blank" rel="noopener noreferrer"><Text value="View GitHub repository"/><ArrowUpRight size={17}/></a>
       </header>
+      <div id="project-demo">{demo===slug && <ProjectDemo slug={slug}/>}</div>
       {slug === "atelier-stock-sap-cap" && <StockExample/>}
       <section className="project-detail-section" aria-labelledby="project-goal">
         <span className="eyebrow">01 / <Text value="BUSINESS GOAL"/></span><h2 id="project-goal"><Text value="Project purpose"/></h2>
