@@ -6,9 +6,9 @@ import { products } from './profileData/projects';
 
 beforeEach(() => { window.scrollTo = jest.fn(); });
 
-test('keeps the original ten projects and both SAP projects', () => {
-  expect(products).toHaveLength(12);
-  const original = products.filter(project => !["SAP Incident Management", "Atelier Stock — SAP CAP"].includes(project.title));
+test('keeps the original ten projects with both SAP projects and Retail Analytics', () => {
+  expect(products).toHaveLength(13);
+  const original = products.filter(project => !["Retail Big Data Analytics", "SAP Incident Management", "Atelier Stock — SAP CAP"].includes(project.title));
   expect(original[2].title).toBe('House Price Prediction using Machine Learning');
   expect(original[9].title).toBe('Ecommerce');
   products.forEach(project => {

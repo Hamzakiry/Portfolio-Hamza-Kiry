@@ -1,3 +1,4 @@
+import retailCover from "../images/retail/ventes.png";
 import stockImage from "../images/atelier-stock-sap-cap/graphs.png";
 import { projectDetails } from "./projectDetails";
 import sapIncidentImage from "../images/sap-incident-management/incidents-list.webp";
@@ -106,6 +107,13 @@ products.unshift({
   thumbnail: stockImage,
   technologies: ["SAP CAP", "Node.js", "CDS", "OData V4", "SQLite", "PostgreSQL", "PWA"],
   description: "I built a French and Arabic stock app with SAP CAP. It flags shortages and suggests which batches to use first based on expiry dates."
+});
+
+products.unshift({
+  title: "Retail Big Data Analytics",
+  link: "https://github.com/Hamzakiry/retail-big-data-analytics",
+  thumbnail: retailCover,
+  description: "I used PySpark to reconcile 1,067,371 sales records, prevent double counting and segment 5,878 customers with MLlib."
 });
 
 // Every gallery and homepage card opens its case study before the source repository.

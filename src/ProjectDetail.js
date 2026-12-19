@@ -24,6 +24,10 @@ export default function ProjectDetail() {
         <p className="project-context"><Text value={details.context}/></p>
         <p><Text value={project.description}/></p>
         {project.technologies?.length > 0 && <ul className="project-tags" aria-label={t("Technologies")}>{project.technologies.map(tech => <li key={tech}>{tech}</li>)}</ul>}
+        {slug === "retail-big-data-analytics" && <>
+          <a className="primary-button" href={process.env.PUBLIC_URL + "/retail/index.html?" + language} target="_blank" rel="noopener noreferrer"><Text value="Try the demo"/><ArrowUpRight size={17}/></a>
+          <a className="primary-button" href={process.env.PUBLIC_URL + "/retail/Retail_Analytics_Hamza_Kiry.pdf"} target="_blank" rel="noopener noreferrer"><Text value="Report (PDF, FR)"/><ArrowUpRight size={17}/></a>
+        </>}
         {slug === "covid-19-dashboard" && <a className="primary-button" href={process.env.PUBLIC_URL + "/covid/index.html?" + language} target="_blank" rel="noopener noreferrer"><Text value="Try the demo"/><ArrowUpRight size={17}/></a>}
         {["sneaks","flight-radar-analytics"].includes(slug) && <button className="primary-button" aria-expanded={demo===slug} aria-controls="project-demo" onClick={()=>setDemo(demo===slug ? null : slug)}><Text value={demo===slug ? "Close demo" : "Try the demo"}/></button>}
         <a href={project.link} className="primary-button" target="_blank" rel="noopener noreferrer"><Text value="View GitHub repository"/><ArrowUpRight size={17}/></a>

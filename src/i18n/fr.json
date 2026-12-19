@@ -501,5 +501,22 @@
   "Desktop comparison of cumulative counts across the available archive.": "Comparaison des cumuls sur ordinateur pour toute la période disponible.",
   "Inspect a date on mobile": "Consulter une date sur mobile",
   "Morocco and Algeria in November 2021": "Maroc et Algérie en novembre 2021",
-  "The cursor selects 30 November while the chart keeps the full year in view.": "Le curseur sélectionne le 30 novembre tout en gardant la courbe de l’année visible."
+  "The cursor selects 30 November while the chart keeps the full year in view.": "Le curseur sélectionne le 30 novembre tout en gardant la courbe de l’année visible.",
+  "I used PySpark to reconcile 1,067,371 sales records, prevent double counting and segment 5,878 customers with MLlib.": "J’ai utilisé PySpark pour rapprocher 1 067 371 lignes de transactions, éviter les doubles comptages et segmenter 5 878 clients avec MLlib.",
+  "DATA ENGINEERING · PERSONAL PROJECT · 2026": "INGÉNIERIE DES DONNÉES · PROJET PERSONNEL · 2026",
+  "Which markets drive sales, and how often do customers return? Before answering, I checked whether the two UCI Online Retail II spreadsheets covered the same dates.": "Quels marchés génèrent le plus de ventes et à quelle fréquence les clients reviennent-ils ? Avant de répondre, j’ai vérifié si les deux feuilles du jeu de données UCI Online Retail II couvraient les mêmes dates.",
+  "I matched all 22,523 overlapping lines from 1–9 December 2010, keeping repeated items within a single sheet.": "J’ai identifié les 22 523 lignes communes du 1er au 9 décembre 2010, tout en préservant les répétitions internes à chaque feuille.",
+  "I separated credit notes and corrections before calculating £20.53 million in gross sales across 43 markets.": "J’ai isolé les avoirs et les corrections avant de calculer 20,53 millions de livres sterling de ventes brutes sur 43 marchés.",
+  "I compared K-Means models with two, three and four groups using purchase recency, frequency and spending. Two groups achieved the highest silhouette score at 0.627.": "J’ai comparé trois modèles K-Means à partir de la récence, de la fréquence et du montant des achats. Parmi les essais à deux, trois et quatre groupes, deux groupes obtiennent la meilleure silhouette avec 0,627.",
+  "I checked 75 monthly figures independently in Python. For the same monthly row count, Pandas took 0.146 s and Spark took 3.016 s in median warm runs. On this PC, distributed processing added overhead for a small query.": "J’ai contrôlé indépendamment 75 indicateurs mensuels en Python. Pour le même comptage mensuel, la durée médiane après chauffe était de 0,146 s avec Pandas et de 3,016 s avec Spark. Sur ce PC, le traitement distribué ajoutait un surcoût pour cette requête simple.",
+  "Two Docker workers ran on one computer. The web demo uses aggregate results only. The full Streamlit app reads PostgreSQL locally. The archive ends on 9 December 2011, so the final month is incomplete.": "Deux workers Docker ont tourné sur un seul ordinateur. La démo web utilise uniquement les résultats agrégés. L’application Streamlit complète interroge PostgreSQL en local. L’archive s’arrête au 9 décembre 2011, le dernier mois est donc incomplet.",
+  "Retail Analytics monthly sales dashboard": "Tableau de bord des ventes mensuelles Retail Analytics",
+  "Streamlit dashboard with market and period filters. The product ranking covers all markets and dates.": "Tableau de bord Streamlit avec filtres par marché et période. Le classement des produits couvre tous les marchés et toutes les dates.",
+  "Customer segmentation": "Segmentation client",
+  "RFM profiles from MLlib": "Profils RFM obtenus avec MLlib",
+  "Identified customers account for 84.9% of gross sales.": "Les clients identifiés représentent 84,9 % des ventes brutes.",
+  "Data reconciliation": "Rapprochement des données",
+  "Breakdown of source records and exclusions": "Détail des lignes sources et des exclusions",
+  "From the two source sheets to 1,019,654 sales lines.": "Des deux feuilles sources à 1 019 654 lignes de vente.",
+  "Report (PDF, FR)": "Rapport (PDF)"
 }

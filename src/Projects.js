@@ -8,6 +8,7 @@ import PortfolioNav from "./components/PortfolioNav";
 import PortfolioFooter from "./components/PortfolioFooter";
 
 const categories = {
+ "Retail Big Data Analytics": ["Big Data", "AI"],
  "Atelier Stock — SAP CAP": ["SAP", "Web & ERP"],
  "SAP Incident Management": ["SAP", "Web & ERP"],
  "Intelligent Quotation with Odoo 17 & Local AI": ["AI", "Web & ERP"],

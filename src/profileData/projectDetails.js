@@ -1,3 +1,6 @@
+import segmentsRetail from "../images/retail/segments.png";
+import auditRetail from "../images/retail/qualite.png";
+import mobileRetail from "../images/retail/mobile.png";
 import mobileCovid from "../images/covid/mobile.png";
 import stockHome from "../images/atelier-stock-sap-cap/dashboard.png";
 import stockArabic from "../images/atelier-stock-sap-cap/arshop.png";
@@ -17,6 +20,52 @@ import flightWorld from "../images/nador-flight-monitor/live-world.webp";
 
 // Case-study summaries based on the linked public repositories.
 export const projectDetails = {
+  "Retail Big Data Analytics": {
+    "slug": "retail-big-data-analytics",
+    "context": "DATA ENGINEERING · PERSONAL PROJECT · 2026",
+    "goal": "Which markets drive sales, and how often do customers return? Before answering, I checked whether the two UCI Online Retail II spreadsheets covered the same dates.",
+    "features": [
+      "I matched all 22,523 overlapping lines from 1–9 December 2010, keeping repeated items within a single sheet.",
+      "I separated credit notes and corrections before calculating £20.53 million in gross sales across 43 markets.",
+      "I compared K-Means models with two, three and four groups using purchase recency, frequency and spending. Two groups achieved the highest silhouette score at 0.627."
+    ],
+    "flow": [
+      "UCI Online Retail II",
+      "PySpark / Docker",
+      "Parquet / Spark SQL",
+      "MLlib / PostgreSQL",
+      "Streamlit / Plotly"
+    ],
+    "learning": "I checked 75 monthly figures independently in Python. For the same monthly row count, Pandas took 0.146 s and Spark took 3.016 s in median warm runs. On this PC, distributed processing added overhead for a small query.",
+    "scope": "Two Docker workers ran on one computer. The web demo uses aggregate results only. The full Streamlit app reads PostgreSQL locally. The archive ends on 9 December 2011, so the final month is incomplete.",
+    "technologies": [
+      "PySpark",
+      "Docker",
+      "Spark SQL",
+      "Parquet",
+      "PostgreSQL",
+      "MLlib",
+      "Streamlit",
+      "Plotly"
+    ],
+    "previewAlt": "Retail Analytics monthly sales dashboard",
+    "previewCaption": "Streamlit dashboard with market and period filters. The product ranking covers all markets and dates.",
+    "screenshots": [
+      {
+        "src": segmentsRetail,
+        "title": "Customer segmentation",
+        "alt": "RFM profiles from MLlib",
+        "caption": "Identified customers account for 84.9% of gross sales."
+      },
+      {
+        "src": auditRetail,
+        "title": "Data reconciliation",
+        "alt": "Breakdown of source records and exclusions",
+        "caption": "From the two source sheets to 1,019,654 sales lines."
+      }
+    ],
+    "previewMobile": mobileRetail
+  },
   "Intelligent Quotation with Odoo 17 & Local AI": {
   "slug": "intelligent-quotation-odoo",
   "context": "MEDIA TELECOM / TWO-MONTH ASSISTANT ENGINEER INTERNSHIP / 2026",
