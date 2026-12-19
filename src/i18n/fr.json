@@ -484,5 +484,22 @@
   "Check, receive, issue or count stock from the home screen.": "Consulter, recevoir, sortir ou compter le stock depuis l’accueil.",
   "Arabic on mobile": "Arabe sur mobile",
   "Right-to-left mobile dashboard": "Tableau de bord mobile de droite à gauche",
-  "The same actions and alerts are available in a right-to-left layout.": "Les mêmes actions et alertes sont disponibles dans une interface de droite à gauche."
+  "The same actions and alerts are available in a right-to-left layout.": "Les mêmes actions et alertes sont disponibles dans une interface de droite à gauche.",
+  "Explore 161,568 daily records from 198 countries and territories. Compare two historical series, inspect a date and export the selection as CSV.": "Explorez 161 568 relevés quotidiens de 198 pays et territoires. Comparez deux séries historiques, consultez une date et exportez la sélection en CSV.",
+  "DATA ANALYSIS · HISTORICAL SERIES · 2020–2022": "ANALYSE DE DONNÉES · SÉRIES HISTORIQUES · 2020–2022",
+  "How can two countries be compared on exactly the same dates? I extended my single-country Streamlit exploration with a browser comparison using the same CSV archive.": "Comment comparer deux pays aux mêmes dates ? À partir de mon tableau de bord Streamlit centré sur un pays, j’ai créé un comparateur web alimenté par la même archive CSV.",
+  "Check 816 dates per territory with Pandas. The source contains no duplicate country-date pairs or missing values in the selected fields.": "Vérifier avec Pandas les 816 dates de chaque territoire. Aucun doublon pays-date ni valeur manquante dans les champs retenus.",
+  "Keep the first observation and each month’s final available total. Summing daily cumulative counts would count the same cases repeatedly.": "Conserver le premier relevé puis le dernier cumul disponible de chaque mois. Additionner les cumuls quotidiens compterait plusieurs fois les mêmes cas.",
+  "Switch between confirmed cases and reported deaths. Move the date slider to read both totals, then export all observations for the selected period.": "Choisir les cas confirmés ou les décès déclarés. Déplacer le curseur pour lire les deux cumuls puis exporter tous les relevés de la période choisie.",
+  "Daily CSV": "CSV quotidien",
+  "Pandas checks": "Contrôles Pandas",
+  "Monthly snapshots": "Relevés mensuels",
+  "Interactive chart and CSV": "Graphique interactif et CSV",
+  "I traced the exported values back to the source rows. I excluded recoveries because all 198 territories report zero in the last snapshot, which cannot establish that no one recovered.": "J’ai vérifié les valeurs exportées en remontant aux lignes sources. J’ai écarté les guérisons car les 198 territoires affichent zéro au dernier relevé. Ce chiffre ne suffit pas à conclure à une absence de guérisons.",
+  "The archive runs from 22 January 2020 to 16 April 2022. Raw totals are sensitive to population size, reporting and testing practices. The original app uses Streamlit and Plotly. The portfolio demo runs in JavaScript with SVG.": "L’archive couvre la période du 22 janvier 2020 au 16 avril 2022. Les effectifs bruts dépendent de la taille de la population, des déclarations et du dépistage. L’application initiale utilise Streamlit et Plotly. La démo du portfolio utilise JavaScript et SVG.",
+  "Confirmed cases in Morocco and Tunisia over time": "Évolution des cas confirmés au Maroc et en Tunisie",
+  "Desktop comparison of cumulative counts across the available archive.": "Comparaison des cumuls sur ordinateur pour toute la période disponible.",
+  "Inspect a date on mobile": "Consulter une date sur mobile",
+  "Morocco and Algeria in November 2021": "Maroc et Algérie en novembre 2021",
+  "The cursor selects 30 November while the chart keeps the full year in view.": "Le curseur sélectionne le 30 novembre tout en gardant la courbe de l’année visible."
 }

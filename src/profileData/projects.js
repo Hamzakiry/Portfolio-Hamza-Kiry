@@ -5,7 +5,7 @@ import Pro1 from "../images/Pro1.webp";
 import Pro2 from "../images/Pro2.webp";
 import flightImage from "../images/nador-flight-monitor/live-desktop.webp";
 import sneaksRank from "../images/sneaks/rank.png";
-import Pro5 from "../images/Pro5.webp";
+import covidOverview from "../images/covid/overview.png";
 import houseImage from "../images/house-price-prediction/interface-1440.webp";
 import faceWorkflow from "../images/face-recognition-kotlin/app-home.png";
 import karamaImage from "../images/al-karama/home-desktop.webp";
@@ -69,10 +69,10 @@ const projectData = [
   },
   {
   title: "COVID-19 Global Dashboard",
-  thumbnail: Pro5,
+  thumbnail: covidOverview,
   technologies: ["Streamlit", "Plotly"],
   description:
-    "An interactive dashboard built with Streamlit and Plotly to explore global COVID-19 trends through data cleaning, preprocessing, and dynamic visualizations.",
+    "Explore 161,568 daily records from 198 countries and territories. Compare two historical series, inspect a date and export the selection as CSV.",
   link: "https://github.com/Hamzakiry/covid-main",
 },
 {

@@ -1,3 +1,4 @@
+import mobileCovid from "../images/covid/mobile.png";
 import stockHome from "../images/atelier-stock-sap-cap/dashboard.png";
 import stockArabic from "../images/atelier-stock-sap-cap/arshop.png";
 import shopShot from "../images/sneaks/shop.png";
@@ -322,27 +323,39 @@ export const projectDetails = {
   },
   "COVID-19 Global Dashboard": {
     "slug": "covid-19-dashboard",
-    "context": "DATA VISUALIZATION / PUBLIC DATA",
-    "goal": "Make global COVID-19 trends easier to explore through cleaned datasets and interactive visualizations.",
+    "context": "DATA ANALYSIS · HISTORICAL SERIES · 2020–2022",
+    "goal": "How can two countries be compared on exactly the same dates? I extended my single-country Streamlit exploration with a browser comparison using the same CSV archive.",
     "features": [
-      "Clean and preprocess country and worldwide datasets.",
-      "Filter by country and explore time series through a Streamlit dashboard.",
-      "Use Plotly charts to compare trends interactively."
+      "Check 816 dates per territory with Pandas. The source contains no duplicate country-date pairs or missing values in the selected fields.",
+      "Keep the first observation and each month’s final available total. Summing daily cumulative counts would count the same cases repeatedly.",
+      "Switch between confirmed cases and reported deaths. Move the date slider to read both totals, then export all observations for the selected period."
     ],
     "flow": [
-      "CSV datasets",
-      "Python / Pandas",
-      "Preprocessing",
-      "Streamlit / Plotly"
+      "Daily CSV",
+      "Pandas checks",
+      "Monthly snapshots",
+      "Interactive chart and CSV"
     ],
-    "learning": "Practise data quality checks, time-series exploration and interactive analytics.",
-    "scope": "A historical data exploration project, not a live public-health reporting service or medical advice.",
+    "learning": "I traced the exported values back to the source rows. I excluded recoveries because all 198 territories report zero in the last snapshot, which cannot establish that no one recovered.",
+    "scope": "The archive runs from 22 January 2020 to 16 April 2022. Raw totals are sensitive to population size, reporting and testing practices. The original app uses Streamlit and Plotly. The portfolio demo runs in JavaScript with SVG.",
     "technologies": [
       "Python",
       "Pandas",
-      "NumPy",
       "Streamlit",
-      "Plotly"
+      "Plotly",
+      "JavaScript",
+      "SVG"
+    ],
+    "previewAlt": "Confirmed cases in Morocco and Tunisia over time",
+    "previewCaption": "Desktop comparison of cumulative counts across the available archive.",
+    "screenshots": [
+      {
+        "src": mobileCovid,
+        "portrait": true,
+        "title": "Inspect a date on mobile",
+        "alt": "Morocco and Algeria in November 2021",
+        "caption": "The cursor selects 30 November while the chart keeps the full year in view."
+      }
     ]
   },
   "House Price Prediction using Machine Learning": {

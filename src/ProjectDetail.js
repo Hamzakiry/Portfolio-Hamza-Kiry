@@ -10,7 +10,7 @@ import { products } from "./profileData/projects";
 
 export default function ProjectDetail() {
   const { slug } = useParams();
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [demo,setDemo] = useState(null);
   const project = products.find(item => item.details?.slug === slug);
   useEffect(() => { window.scrollTo(0, 0); }, [slug]);
@@ -24,6 +24,7 @@ export default function ProjectDetail() {
         <p className="project-context"><Text value={details.context}/></p>
         <p><Text value={project.description}/></p>
         {project.technologies?.length > 0 && <ul className="project-tags" aria-label={t("Technologies")}>{project.technologies.map(tech => <li key={tech}>{tech}</li>)}</ul>}
+        {slug === "covid-19-dashboard" && <a className="primary-button" href={process.env.PUBLIC_URL + "/covid/index.html?" + language} target="_blank" rel="noopener noreferrer"><Text value="Try the demo"/><ArrowUpRight size={17}/></a>}
         {["sneaks","flight-radar-analytics"].includes(slug) && <button className="primary-button" aria-expanded={demo===slug} aria-controls="project-demo" onClick={()=>setDemo(demo===slug ? null : slug)}><Text value={demo===slug ? "Close demo" : "Try the demo"}/></button>}
         <a href={project.link} className="primary-button" target="_blank" rel="noopener noreferrer"><Text value="View GitHub repository"/><ArrowUpRight size={17}/></a>
       </header>
