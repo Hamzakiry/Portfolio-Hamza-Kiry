@@ -23,13 +23,6 @@ const projectData = [
       "Two-month assistant engineer internship project: connect Odoo 17 to a local AI service to structure customer requirements, retrieve similar projects and prepare quotations with human validation.",
   },
   {
-    title: "Python Invaders Game",
-    link: "https://github.com/Hamzakiry/Python-Invaders-Game-main",
-    thumbnail: Pro1,
-    technologies: ["Python"],
-    description: "A Python game project showcasing gameplay logic and interface design.",
-  },
-  {
     title: "Ecommerce",
     link: "https://github.com/Hamzakiry/ecommerce",
     thumbnail: Pro2,
@@ -83,7 +76,14 @@ const projectData = [
   description:
     "Academic housing-price regression project with a reproducible training pipeline, model comparison and a Streamlit interface. Original 2025 notebook preserved; improvements added in December 2026.",
   link: "https://github.com/Hamzakiry/-House-Price-Prediction-using-Machine-Learning",
-}
+},
+  {
+    title: "Python Invaders Game",
+    link: "https://github.com/Hamzakiry/Python-Invaders-Game-main",
+    thumbnail: Pro1,
+    technologies: ["Python"],
+    description: "A Python game project showcasing gameplay logic and interface design.",
+  },
 ];
 
 // Keep complete project records together when changing the gallery order.
@@ -109,7 +109,7 @@ products.unshift({
   description: "I built a French and Arabic stock app with SAP CAP. It flags shortages and suggests which batches to use first based on expiry dates."
 });
 
-products.unshift({
+products.splice(3, 0, {
   title: "Retail Big Data Analytics",
   link: "https://github.com/Hamzakiry/retail-big-data-analytics",
   thumbnail: retailCover,

@@ -8,9 +8,11 @@ beforeEach(() => { window.scrollTo = jest.fn(); });
 
 test('keeps the original ten projects with both SAP projects and Retail Analytics', () => {
   expect(products).toHaveLength(13);
+  expect(products[3].title).toBe('Retail Big Data Analytics');
+  expect(products[products.length - 1].title).toBe('Python Invaders Game');
   const original = products.filter(project => !["Retail Big Data Analytics", "SAP Incident Management", "Atelier Stock — SAP CAP"].includes(project.title));
-  expect(original[2].title).toBe('House Price Prediction using Machine Learning');
-  expect(original[9].title).toBe('Ecommerce');
+  expect(original[1].title).toBe('House Price Prediction using Machine Learning');
+  expect(original[8].title).toBe('Ecommerce');
   products.forEach(project => {
     expect(project.description).toBeTruthy();
     expect(project.thumbnail).toBeTruthy();
