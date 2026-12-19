@@ -15,7 +15,7 @@ const categories = {
  "COVID-19 Global Dashboard": ["Big Data"],
  "House Price Prediction using Machine Learning": ["AI"],
  "Face Recognition Kotlin": ["AI", "Mobile"],
- "Ecommerce": ["Web & ERP"], "Sneaks": ["Web & ERP", "Mobile"],
+ "Ecommerce": ["Web & ERP"], "Sneaks": ["AI", "Mobile"],
  "Al Karama": ["Web & ERP"], "Hosmony RSE Atlas": ["Web & ERP"],
  "Python Invaders Game": ["Other"]
 };

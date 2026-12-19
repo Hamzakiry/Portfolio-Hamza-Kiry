@@ -4,7 +4,7 @@ import sapIncidentImage from "../images/sap-incident-management/incidents-list.w
 import Pro1 from "../images/Pro1.webp";
 import Pro2 from "../images/Pro2.webp";
 import flightImage from "../images/nador-flight-monitor/live-desktop.webp";
-import Pro4 from "../images/Pro4.webp";
+import sneaksRank from "../images/sneaks/rank.png";
 import Pro5 from "../images/Pro5.webp";
 import houseImage from "../images/house-price-prediction/interface-1440.webp";
 import faceWorkflow from "../images/face-recognition-kotlin/app-home.png";
@@ -44,8 +44,8 @@ const projectData = [
   {
     title: "Sneaks",
     link: "https://github.com/Hamzakiry/sneaks",
-    thumbnail: Pro4,
-    description: "A project around sneakers with modern UI presentation.",
+    thumbnail: sneaksRank,
+    description: "Sneaks ranks shoes on Android using cosine similarity, favourites and recent views. Recommendations work offline.",
   },
   {
     title: "Face Recognition Kotlin",

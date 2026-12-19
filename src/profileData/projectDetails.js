@@ -1,3 +1,5 @@
+import shopShot from "../images/sneaks/shop.png";
+import detailShot from "../images/sneaks/detail.png";
 import faceResult from "../images/face-recognition-kotlin/app-result.png";
 import faceExisting from "../images/face-recognition-kotlin/app-settings.png";
 import odooSpecification from "../images/odoo-quotation/production-specification.webp";
@@ -142,23 +144,46 @@ export const projectDetails = {
   },
   "Sneaks": {
     "slug": "sneaks",
-    "context": "MOBILE UI / FLUTTER",
-    "goal": "Explore a sneaker-focused mobile interface built with Flutter.",
+    "context": "MOBILE · CONTENT-BASED RECOMMENDATIONS",
+    "goal": "How can a small shop suggest relevant pairs without an account or other shoppers’ data?",
     "features": [
-      "Organize sneaker data, models, images and reusable interface components.",
-      "Use custom navigation, typography and animations in a Flutter application."
+      "Python encodes the model, category, colour family and price of each pair. Scikit-learn computes an 8 × 8 cosine similarity matrix.",
+      "Dart gives each favourite a weight of 2 and the open product a weight of 4. The last five views contribute less as they age, from 1 to 1/5.",
+      "The home screen shows up to four suggestions, excluding favourites and pairs in the cart. SQLite keeps the history on the device."
     ],
     "flow": [
-      "Local sneaker data",
-      "Dart models",
-      "Flutter widgets",
-      "Navigation / animations"
+      "Product attributes",
+      "Cosine similarity",
+      "Local ranking",
+      "Personalised selection"
     ],
-    "learning": "Practise widget composition, visual consistency and mobile navigation.",
-    "scope": "A UI learning project with upstream tutorial credits retained in the repository. No payment service or production backend is claimed.",
+    "learning": "Precomputing similarities keeps the app independent of a server. Adding new shoes requires regenerating the matrix.",
+    "scope": "Eight demo products and simulated checkout. Tests cover ranking exclusions and checkout. Recommendation relevance has not been measured with users.",
     "technologies": [
       "Flutter",
-      "Dart"
+      "Dart",
+      "Python",
+      "scikit-learn",
+      "SQLite"
+    ],
+    "previewPortrait": true,
+    "previewAlt": "Sneaks recommendations on Android",
+    "previewCaption": "After saving Air Max, the two Zoom models rank first. Both share its running category.",
+    "screenshots": [
+      {
+        "src": shopShot,
+        "portrait": true,
+        "title": "Before the first favourite",
+        "alt": "Initial Nike catalogue in Sneaks",
+        "caption": "The shop opens with the full catalogue. Tap a heart to personalise it."
+      },
+      {
+        "src": detailShot,
+        "portrait": true,
+        "title": "Similar pairs",
+        "alt": "Sneaks product sheet with available sizes",
+        "caption": "Opening a product gives it the strongest individual weight in the ranking."
+      }
     ]
   },
   "Face Recognition Kotlin": {
