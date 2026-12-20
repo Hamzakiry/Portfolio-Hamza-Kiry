@@ -345,31 +345,6 @@ export const projectDetails = {
     }
   ]
 },
-  "Hosmony RSE Atlas": {
-    "slug": "hosmony-rse-atlas",
-    "context": "WEB MAPPING / SUSTAINABILITY",
-    "goal": "Centralize sustainability events and key CSR actors in Morocco in a searchable map-based directory.",
-    "features": [
-      "Search and filter entries by type, region, theme and sector.",
-      "Display entries on a Leaflet map and add records stored locally in the browser.",
-      "Export filtered results to CSV and mark entries as verified."
-    ],
-    "flow": [
-      "JSON seed / localStorage",
-      "React / TypeScript",
-      "Search / filters",
-      "Leaflet map / CSV"
-    ],
-    "learning": "Connect geographic visualization, structured filters and browser-side persistence.",
-    "scope": "User-added records remain in local browser storage; this is not a shared multi-user database.",
-    "technologies": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Leaflet",
-      "Tailwind CSS"
-    ]
-  },
   "COVID-19 Global Dashboard": {
     "slug": "covid-19-dashboard",
     "context": "DATA ANALYSIS · HISTORICAL SERIES · 2020–2022",

@@ -17,7 +17,7 @@ const categories = {
  "House Price Prediction using Machine Learning": ["AI"],
  "Face Recognition Kotlin": ["AI", "Mobile"],
  "Ecommerce": ["Web & ERP"], "Sneaks": ["AI", "Mobile"],
- "Al Karama": ["Web & ERP"], "Hosmony RSE Atlas": ["Web & ERP"],
+ "Al Karama": ["Web & ERP"],
  "Python Invaders Game": ["Other"]
 };
 export default function Projects() {

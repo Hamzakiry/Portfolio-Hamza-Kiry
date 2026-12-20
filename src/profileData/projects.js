@@ -10,7 +10,6 @@ import covidOverview from "../images/covid/overview.png";
 import houseImage from "../images/house-price-prediction/interface-1440.webp";
 import faceWorkflow from "../images/face-recognition-kotlin/app-home.png";
 import karamaImage from "../images/al-karama/home-desktop.webp";
-import Pro9 from "../images/Pro9.webp";
 import odooDashboard from "../images/odoo-quotation/estimation-dashboard.webp";
 
 const projectData = [
@@ -54,12 +53,6 @@ const projectData = [
     thumbnail: karamaImage,
     technologies: ["HTML", "CSS", "JavaScript", "PHP", "SQLite"],
     description: "School presentation website with classes, activities, a photo gallery and pre-enrolment without an account. Two-month internship project, improved in December 2026.",
-  },
-  {
-    title: "Hosmony RSE Atlas",
-    link: "https://github.com/Hamzakiry/Hosmony-RSE-Atlas",
-    thumbnail: Pro9,
-    description: "A project focused on Atlas and RSE-related implementation.",
   },
   {
   title: "COVID-19 Global Dashboard",
