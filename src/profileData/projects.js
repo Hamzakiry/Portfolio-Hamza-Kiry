@@ -1,3 +1,4 @@
+import pulseCover from "../images/pulse/stream.png";
 import retailCover from "../images/retail/ventes.png";
 import stockImage from "../images/atelier-stock-sap-cap/graphs.png";
 import { projectDetails } from "./projectDetails";
@@ -107,6 +108,13 @@ products.splice(3, 0, {
   link: "https://github.com/Hamzakiry/retail-big-data-analytics",
   thumbnail: retailCover,
   description: "I used PySpark to reconcile 1,067,371 sales records, prevent double counting and segment 5,878 customers with MLlib."
+});
+
+products.splice(4, 0, {
+  title: "Pulse — Twitter Sentiment Analysis",
+  thumbnail: pulseCover,
+  link: "https://github.com/Hamzakiry/Twitter-Sentiment-analyse",
+  description: "I replayed 1,000 historical tweets through Kafka and Spark and checked every prediction stored in MongoDB."
 });
 
 // Every gallery and homepage card opens its case study before the source repository.

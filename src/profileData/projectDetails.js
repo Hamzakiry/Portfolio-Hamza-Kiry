@@ -1,3 +1,5 @@
+import pulseCorpus from "../images/pulse/corpus.png";
+import pulseMobile from "../images/pulse/mobile.png";
 import segmentsRetail from "../images/retail/segments.png";
 import auditRetail from "../images/retail/qualite.png";
 import mobileRetail from "../images/retail/mobile.png";
@@ -20,6 +22,51 @@ import flightWorld from "../images/nador-flight-monitor/live-world.webp";
 
 // Case-study summaries based on the linked public repositories.
 export const projectDetails = {
+  "Pulse — Twitter Sentiment Analysis": {
+    "slug": "twitter-sentiment-analysis",
+    "context": "BIG DATA · NLP · STREAMING",
+    "goal": "Which topics attract negative comments? I built two views to distinguish the original annotations from the predictions made during replay.",
+    "features": [
+      "I found all 1,000 validation IDs in the training file. After removing overlapping IDs, matching normalized texts and empty examples, I retained 67,529 training rows.",
+      "With the same TF-IDF features, logistic regression reached a validation macro F1 of 0.583 versus 0.549 for Complement Naive Bayes.",
+      "Spark checkpoints preserve progress. Each replayed row has a stable key so MongoDB can update it without creating a duplicate."
+    ],
+    "flow": [
+      "CSV",
+      "Kafka",
+      "Spark Structured Streaming",
+      "MongoDB",
+      "Pulse"
+    ],
+    "learning": "The model struggled most with off-topic messages (F1 of 0.421). My next experiment would include the target brand alongside the text.",
+    "scope": "The local demo replays historical data on one machine. I used the validation set to select the model. An independent test is still needed.",
+    "technologies": [
+      "PySpark",
+      "Kafka",
+      "MongoDB",
+      "Docker Compose",
+      "Python",
+      "scikit-learn",
+      "NLP"
+    ],
+    "previewAlt": "Pulse sentiment dashboard",
+    "previewCaption": "All 1,000 replayed messages were verified in MongoDB.",
+    "screenshots": [
+      {
+        "src": pulseCorpus,
+        "title": "Annotated corpus",
+        "alt": "Original sentiment labels",
+        "caption": "73,824 non-empty texts from 74,682 rows."
+      },
+      {
+        "src": pulseMobile,
+        "portrait": true,
+        "title": "Topic filter",
+        "alt": "Mobile view filtered by Amazon",
+        "caption": "The Amazon filter selects 34 messages in this replay."
+      }
+    ]
+  },
   "Retail Big Data Analytics": {
     "slug": "retail-big-data-analytics",
     "context": "DATA ENGINEERING · PERSONAL PROJECT · 2026",
