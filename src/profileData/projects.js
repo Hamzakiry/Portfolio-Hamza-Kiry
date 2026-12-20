@@ -3,8 +3,6 @@ import retailCover from "../images/retail/ventes.png";
 import stockImage from "../images/atelier-stock-sap-cap/graphs.png";
 import { projectDetails } from "./projectDetails";
 import sapIncidentImage from "../images/sap-incident-management/incidents-list.webp";
-import Pro1 from "../images/Pro1.webp";
-import Pro2 from "../images/Pro2.webp";
 import flightImage from "../images/nador-flight-monitor/live-desktop.webp";
 import sneaksRank from "../images/sneaks/rank.png";
 import covidOverview from "../images/covid/overview.png";
@@ -23,11 +21,13 @@ const projectData = [
       "Two-month assistant engineer internship project: connect Odoo 17 to a local AI service to structure customer requirements, retrieve similar projects and prepare quotations with human validation.",
   },
   {
-    title: "Ecommerce",
-    link: "https://github.com/Hamzakiry/ecommerce",
-    thumbnail: Pro2,
-    description: "An e-commerce application focused on online shopping features.",
-  },
+  title: "House Price Prediction using Machine Learning",
+  thumbnail: houseImage,
+  technologies: ["Python", "Pandas", "scikit-learn", "Streamlit"],
+  description:
+    "Academic housing-price regression project with a reproducible training pipeline, model comparison and a Streamlit interface. Original 2025 notebook preserved; improvements added in December 2026.",
+  link: "https://github.com/Hamzakiry/-House-Price-Prediction-using-Machine-Learning",
+},
   {
     title: "Nador Flight Monitor",
     link: "https://github.com/Hamzakiry/Flight-Radar-Analytics-Dashboard",
@@ -63,28 +63,10 @@ const projectData = [
     "Explore 161,568 daily records from 198 countries and territories. Compare two historical series, inspect a date and export the selection as CSV.",
   link: "https://github.com/Hamzakiry/covid-main",
 },
-{
-  title: "House Price Prediction using Machine Learning",
-  thumbnail: houseImage,
-  technologies: ["Python", "Pandas", "scikit-learn", "Streamlit"],
-  description:
-    "Academic housing-price regression project with a reproducible training pipeline, model comparison and a Streamlit interface. Original 2025 notebook preserved; improvements added in December 2026.",
-  link: "https://github.com/Hamzakiry/-House-Price-Prediction-using-Machine-Learning",
-},
-  {
-    title: "Python Invaders Game",
-    link: "https://github.com/Hamzakiry/Python-Invaders-Game-main",
-    thumbnail: Pro1,
-    technologies: ["Python"],
-    description: "A Python game project showcasing gameplay logic and interface design.",
-  },
 ];
 
 // Keep complete project records together when changing the gallery order.
 export const products = [...projectData];
-const ecommerceIndex = products.findIndex(project => project.title === "Ecommerce");
-const houseIndex = products.findIndex(project => project.title === "House Price Prediction using Machine Learning");
-[products[ecommerceIndex], products[houseIndex]] = [products[houseIndex], products[ecommerceIndex]];
 
 products.unshift({
   title: "SAP Incident Management",

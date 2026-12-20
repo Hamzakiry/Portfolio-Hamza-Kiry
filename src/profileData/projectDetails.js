@@ -171,49 +171,6 @@ export const projectDetails = {
     }
   ]
 },
-  "Python Invaders Game": {
-    "slug": "python-invaders",
-    "context": "GAME DEVELOPMENT / PYTHON",
-    "goal": "Build an interactive Space Invaders game around a continuous gameplay loop.",
-    "features": [
-      "Handle player input and update the game state.",
-      "Render game graphics and integrate audio using Pygame."
-    ],
-    "flow": [
-      "Player input",
-      "Python / game loop",
-      "Pygame",
-      "Graphics / audio"
-    ],
-    "learning": "Practise event handling, state updates and the separation of game logic from rendering.",
-    "scope": "A learning game project using Pygame; no commercial release or performance benchmark is claimed.",
-    "technologies": [
-      "Python",
-      "Pygame"
-    ]
-  },
-  "Ecommerce": {
-    "slug": "ecommerce",
-    "context": "WEB APPLICATION / PHP",
-    "goal": "Bring customer shopping and product administration into one web application.",
-    "features": [
-      "Provide registration, login, profile updates and order history.",
-      "Manage products, categories and customers through an administration panel.",
-      "Route requests through index.php, with documented input sanitisation and CSRF protection."
-    ],
-    "flow": [
-      "Browser",
-      "PHP / index.php routes",
-      "Customer / admin workflows",
-      "Application data"
-    ],
-    "learning": "Explore server-side routing, forms, customer accounts and administration workflows.",
-    "scope": "Features are described in the repository. This presentation does not certify production security or live email delivery.",
-    "technologies": [
-      "PHP",
-      "Chart.js"
-    ]
-  },
   "Nador Flight Monitor": {
     "slug": "flight-radar-analytics",
     "context": "ONE-MONTH INTERNSHIP CONTEXT / AUGUST 2024 · FLUTTER REBUILD / 2026",

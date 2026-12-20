@@ -17,7 +17,7 @@ const categories = {
  "COVID-19 Global Dashboard": ["Big Data"],
  "House Price Prediction using Machine Learning": ["AI"],
  "Face Recognition Kotlin": ["AI", "Mobile"],
- "Ecommerce": ["Web & ERP"], "Sneaks": ["AI", "Mobile"],
+ "Sneaks": ["AI", "Mobile"],
  "Al Karama": ["Web & ERP"],
  "Python Invaders Game": ["Other"]
 };
@@ -27,7 +27,7 @@ export default function Projects() {
   const { t } = useLanguage();
   return <div className="portfolio-site"><PortfolioNav/><main id="main-content" tabIndex={-1} className="projects-page">
     <div className="projects-heading"><span className="eyebrow"><Text value="SELECTED WORK"/> / {products.length} <Text value="PROJECTS"/></span><h1><Text value={"Ideas turned into"}/><br/><span className="accent"><Text value={"real-world projects."}/></span></h1><p><Text value={"Explore my projects, their technical details and source repositories."}/></p></div>
-    <FilterBar options={["All", "AI", "Big Data", "SAP", "Web & ERP", "Mobile", "Other"]} active={filter} onChange={setFilter}/>
+    <FilterBar options={["All", "AI", "Big Data", "SAP", "Web & ERP", "Mobile"]} active={filter} onChange={setFilter}/>
     <p className="filter-result" role="status">{visible.length} / {products.length} <Text value="PROJECTS"/></p>
         <div className="project-grid">
           {visible.map((project) => {

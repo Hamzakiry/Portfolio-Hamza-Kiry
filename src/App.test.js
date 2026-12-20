@@ -6,14 +6,13 @@ import { products } from './profileData/projects';
 
 beforeEach(() => { window.scrollTo = jest.fn(); });
 
-test('keeps the remaining nine projects with SAP, Retail Analytics and Pulse', () => {
-  expect(products).toHaveLength(13);
+test('keeps the remaining seven projects with SAP, Retail Analytics and Pulse', () => {
+  expect(products).toHaveLength(11);
   expect(products[4].details.slug).toBe("twitter-sentiment-analysis");
   expect(products[3].title).toBe('Retail Big Data Analytics');
-  expect(products[products.length - 1].title).toBe('Python Invaders Game');
   const original = products.filter(project => !["Pulse — Twitter Sentiment Analysis", "Retail Big Data Analytics", "SAP Incident Management", "Atelier Stock — SAP CAP"].includes(project.title));
   expect(original[1].title).toBe('House Price Prediction using Machine Learning');
-  expect(original[7].title).toBe('Ecommerce');
+  expect(original).toHaveLength(7);
   products.forEach(project => {
     expect(project.description).toBeTruthy();
     expect(project.thumbnail).toBeTruthy();
