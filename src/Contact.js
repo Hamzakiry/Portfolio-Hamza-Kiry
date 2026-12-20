@@ -48,7 +48,7 @@ export default function Contact({ enabled = process.env.REACT_APP_CONTACT_ENABLE
   }
   return <div className="portfolio-site"><PortfolioNav/>
     <main id="main-content" tabIndex={-1} className="contact-page">
-      <div className="projects-heading"><span className="eyebrow">{t("CONTACT / START A CONVERSATION")}</span><h1>{t("Let’s discuss a final-year internship.")}</h1><p>{t("I’m seeking a six-month final-year internship in France, available from March 2027. Leave your email and message to discuss an opportunity.")}</p></div>
+      <div className="projects-heading"><span className="eyebrow">{t("CONTACT / START A CONVERSATION")}</span><h1>{t("Let’s discuss a final-year internship.")}</h1><p>{t("I’m seeking a six-month final-year internship in France, available from 20 February 2027. Leave your email and message to discuss an opportunity.")}</p></div>
       <div className="contact-page-grid">
         <form ref={fields} className="resume-card contact-form" onSubmit={submit} aria-busy={status === "sending"} aria-label={t("Contact")}>
           <label htmlFor="contact-email">{t("Email")}<input id="contact-email" name="email" type="email" autoComplete="email" required maxLength={254} value={email} onChange={event => setEmail(event.target.value)}/></label>
