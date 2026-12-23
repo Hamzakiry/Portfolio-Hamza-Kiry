@@ -1,3 +1,4 @@
+import orksources from "../images/orkestra/sources.png";
 import pulseCover from "../images/pulse/stream.png";
 import retailCover from "../images/retail/ventes.png";
 import stockImage from "../images/atelier-stock-sap-cap/graphs.png";
@@ -97,6 +98,13 @@ products.splice(4, 0, {
   thumbnail: pulseCover,
   link: "https://github.com/Hamzakiry/Twitter-Sentiment-analyse",
   description: "I replayed 1,000 historical tweets through Kafka and Spark and checked every prediction stored in MongoDB."
+});
+
+products.splice(5, 0, {
+  title: "Orkestra AI",
+  thumbnail: orksources,
+  link: "https://github.com/Hamzakiry/Orkestra-AI",
+  description: "I built a local SAP CAP planner that compares suggestions from simulated Muse and Codex reports. Users decide what enters their calendar."
 });
 
 // Every gallery and homepage card opens its case study before the source repository.

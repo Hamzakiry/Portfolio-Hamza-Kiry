@@ -21,7 +21,59 @@ import flightMobile from "../images/nador-flight-monitor/live-mobile.webp";
 import flightWorld from "../images/nador-flight-monitor/live-world.webp";
 
 // Case-study summaries based on the linked public repositories.
+import orkcompare from "../images/orkestra/compare.png";
+import orkplan from "../images/orkestra/plan.png";
+import orkweek from "../images/orkestra/week.png";
 export const projectDetails = {
+  "Orkestra AI": {
+  "slug": "orkestra-ai",
+  "context": "SAP CAP · PERSONAL PROJECT · 2026",
+  "goal": "What happens when two assistants suggest the same task for different durations? I built Orkestra AI to compare their proposals before adding anything to the calendar.",
+  "features": [
+    "An OData V4 action accepts each report once. Reusing its ID with different content raises a conflict.",
+    "Users can compare two suggestions side by side and trace both back to the original reports.",
+    "The scheduler respects existing appointments and lunch breaks. Users can edit, accept or reject the proposed day."
+  ],
+  "flow": [
+    "JSON",
+    "SAP CAP",
+    "OData V4",
+    "SQLite",
+    "Daily planner"
+  ],
+  "learning": "I separated duplicate imports from similar tasks. Retrying an import is automatic, but merging two proposals requires a decision.",
+  "scope": "Local prototype with simulated reports and rule-based ranking. No live assistant connection or SAP BTP deployment.",
+  "technologies": [
+    "SAP CAP",
+    "Node.js",
+    "CDS",
+    "OData V4",
+    "SQLite",
+    "JavaScript"
+  ],
+  "previewAlt": "Muse and Codex report history",
+  "previewCaption": "Each source shows when its latest report arrived and what still needs review.",
+  "screenshots": [
+    {
+      "src": orkcompare,
+      "title": "Compare suggestions",
+      "alt": "Compare suggestions",
+      "caption": "Choose between 30 and 20 minutes for the same review."
+    },
+    {
+      "src": orkplan,
+      "title": "Review the schedule",
+      "alt": "Review the schedule",
+      "caption": "The new task fits before the 10 am appointment."
+    },
+    {
+      "src": orkweek,
+      "title": "Weekly review",
+      "alt": "Weekly review",
+      "caption": "Completed, pending and deferred tasks appear separately."
+    }
+  ]
+},
   "Pulse — Twitter Sentiment Analysis": {
     "slug": "twitter-sentiment-analysis",
     "context": "BIG DATA · NLP · STREAMING",

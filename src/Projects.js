@@ -8,6 +8,7 @@ import PortfolioNav from "./components/PortfolioNav";
 import PortfolioFooter from "./components/PortfolioFooter";
 
 const categories = {
+ "Orkestra AI": ["SAP", "AI", "Web & ERP"],
  "Pulse — Twitter Sentiment Analysis": ["AI", "Big Data"],
  "Retail Big Data Analytics": ["Big Data", "AI"],
  "Atelier Stock — SAP CAP": ["SAP", "Web & ERP"],
