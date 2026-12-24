@@ -13,11 +13,11 @@ const html = String.raw`<!doctype html>
 <meta name="google-site-verification" content="4Se9ZSrSuTzjrOvj-OuhBqFCtH-VfA7XY5zvNXwtYhE"/>
 <meta name="robots" content="index,follow"/>
 <link rel="canonical" href="${target}"/>
-<link rel="icon" type="image/png" sizes="96x96" href="${target}favicon.png"/>
+<link rel="icon" type="image/png" sizes="96x96" href="${target}hamza-kiry-icon.png"/>
 <meta property="og:site_name" content="Hamza Kiry Portfolio"/>
 <meta property="og:title" content="Hamza Kiry Portfolio"/>
 <meta property="og:url" content="${target}"/>
-<meta property="og:image" content="${target}hamza-kiry.webp"/>
+<meta property="og:image" content="${target}hamza-kiry-portfolio-2026.jpg"/>
 <script>
 (function () {
   var hash = window.location.hash;
@@ -30,13 +30,13 @@ const html = String.raw`<!doctype html>
 <meta http-equiv="refresh" content="0;url=${target}"/>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#101312;color:#f5f5ef;font:16px system-ui,sans-serif}main{max-width:34rem;padding:2rem}a{color:#bdedb5}img{width:72px;height:72px;border-radius:50%}</style>
 </head><body><main>
-<img src="${target}favicon.png" alt="Hamza Kiry" width="72" height="72"/>
+<img src="${target}hamza-kiry-icon.png" alt="Hamza Kiry" width="72" height="72"/>
 <h1>Hamza Kiry Portfolio</h1>
 <p>Mon portfolio est désormais disponible à cette adresse :</p>
 <p><a href="${target}">hamza-kiry-portfolio.vercel.app</a></p>
 </main></body></html>`;
 for (const name of ["index.html", "404.html"]) fs.writeFileSync(path.join(output, name), html);
-for (const name of ["favicon.png", "favicon.ico", "logo192.png", "logo512.png"]) {
+for (const name of ["hamza-kiry-icon.png", "favicon.ico", "logo192.png", "logo512.png"]) {
   fs.copyFileSync(path.resolve(__dirname, "../public", name), path.join(output, name));
 }
 fs.cpSync(path.resolve(__dirname, "../public/cv"), path.join(output, "cv"), { recursive: true });
