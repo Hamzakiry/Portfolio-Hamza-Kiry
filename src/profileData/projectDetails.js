@@ -21,56 +21,64 @@ import flightMobile from "../images/nador-flight-monitor/live-mobile.webp";
 import flightWorld from "../images/nador-flight-monitor/live-world.webp";
 
 // Case-study summaries based on the linked public repositories.
-import orkcompare from "../images/orkestra/compare.png";
-import orkplan from "../images/orkestra/plan.png";
-import orkweek from "../images/orkestra/week.png";
+import orkDay from "../images/orkestra/day.webp";
+import orkPreview from "../images/orkestra/preview.webp";
+import orkMonth from "../images/orkestra/month.webp";
+import orkMobile from "../images/orkestra/mobile.webp";
 export const projectDetails = {
   "Orkestra AI": {
   "slug": "orkestra-ai",
-  "context": "SAP CAP · PERSONAL PROJECT · 2026",
-  "goal": "What happens when two assistants suggest the same task for different durations? I built Orkestra AI to compare their proposals before adding anything to the calendar.",
+  "previewAlt": "Daily agenda with four tasks and two proposed actions",
+  "context": "PERSONAL PROJECT · LOCAL PROTOTYPE · SIMULATED REPORTS",
+  "goal": "I wanted to answer one question each morning. What do I need to do myself, and what can wait? Orkestra keeps my commitments visible while I review new suggestions.",
   "features": [
-    "An OData V4 action accepts each report once. Reusing its ID with different content raises a conflict.",
-    "Users can compare two suggestions side by side and trace both back to the original reports.",
-    "The scheduler respects existing appointments and lunch breaks. Users can edit, accept or reject the proposed day."
+    "The daily view puts overdue tasks first, then sorts by priority and time.",
+    "A Python gateway translates Model Context Protocol (MCP) calls into OData V4 requests. SAP CAP checks the report and stores it in SQLite.",
+    "The planner proposes free time slots around fixed meetings and breaks. Only the user can confirm the schedule."
   ],
   "flow": [
-    "JSON",
-    "SAP CAP",
-    "OData V4",
+    "Assistant reports",
+    "Python MCP",
+    "SAP CAP · OData V4",
     "SQLite",
-    "Daily planner"
+    "Personal agenda"
   ],
-  "learning": "I separated duplicate imports from similar tasks. Retrying an import is automatic, but merging two proposals requires a decision.",
-  "scope": "Local prototype with simulated reports and rule-based ranking. No live assistant connection or SAP BTP deployment.",
+  "learning": "I tested two cases that look similar. Sending the same report twice creates one suggestion. Two assistants proposing the same task produce two suggestions that the user can compare and merge.",
+  "scope": "I tested the MCP server locally with SAP CAP and a temporary SQLite database. The examples use simulated reports. SAP BTP deployment is pending environment access. Live Muse sync has yet to be tested.",
   "technologies": [
     "SAP CAP",
     "Node.js",
     "CDS",
     "OData V4",
+    "Python",
+    "MCP",
     "SQLite",
-    "JavaScript"
+    "Playwright"
   ],
-  "previewAlt": "Muse and Codex report history",
-  "previewCaption": "Each source shows when its latest report arrived and what still needs review.",
   "screenshots": [
     {
-      "src": orkcompare,
-      "title": "Compare suggestions",
-      "alt": "Compare suggestions",
-      "caption": "Choose between 30 and 20 minutes for the same review."
+      "src": orkDay,
+      "title": "My day",
+      "alt": "Daily agenda with four tasks and two proposed actions",
+      "caption": "Four tasks are already on the calendar. The two simulated suggestions stay separate until I review them."
     },
     {
-      "src": orkplan,
-      "title": "Review the schedule",
-      "alt": "Review the schedule",
-      "caption": "The new task fits before the 10 am appointment."
+      "src": orkPreview,
+      "title": "Before and after",
+      "alt": "A 30-minute slot before the SAP CAP tests",
+      "caption": "The sprint review fits from 9 to 9:30. The 11 am meeting stays in place."
     },
     {
-      "src": orkweek,
-      "title": "Weekly review",
-      "alt": "Weekly review",
-      "caption": "Completed, pending and deferred tasks appear separately."
+      "src": orkMonth,
+      "title": "Month",
+      "alt": "Monthly calendar with priority markers",
+      "caption": "Select a day to inspect its tasks and spot urgent work across the month."
+    },
+    {
+      "src": orkMobile,
+      "title": "Mobile",
+      "alt": "Tasks and suggestions on a narrow screen",
+      "caption": "At 390 pixels wide, proposals appear below the task list. Each one shows its source and estimated duration."
     }
   ]
 },

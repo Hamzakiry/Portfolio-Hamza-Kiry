@@ -404,3 +404,16 @@ a, button { -webkit-tap-highlight-color:transparent; }
 .demo-pairs strong,.demo-pairs small {display:block;margin-top:6px;font-size:14px}
 .demo-pairs small {color:var(--mint);font-size:12px}
 @media(max-width:720px){.demo-pairs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.orkGallery{margin:36px 0;padding:clamp(14px,3vw,30px);background:#102641;border-radius:18px;border:1px solid #ffffff21}
+.orkOptions{display:flex;gap:8px;flex-wrap:wrap}
+.orkOptions button{font:inherit;font-size:14px;color:#e7f2ff;cursor:pointer;padding:10px 16px;border:1px solid #ffffff40;background:transparent;border-radius:30px}
+.orkOptions button[aria-pressed=true]{background:#baf5d5;color:#102641}
+.orkOptions button:hover{border-color:#baf5d5}
+.orkGallery :focus-visible{outline:2px solid white;outline-offset:3px}
+.orkGallery figure{margin:0}
+.orkGallery figcaption{margin:18px 0;color:#e6eff8;font-size:15px;line-height:1.6}
+.orkGallery a{display:block}
+.orkGallery img{display:block;width:100%;max-height:640px;object-fit:contain;border-radius:10px;background:#f7f8f5}
+.orkGallery a span{display:flex;align-items:center;gap:6px;margin-top:15px;color:#baf5d5;font-size:14px}
+@media(max-width:600px){.orkOptions{display:grid;grid-template-columns:1fr 1fr}.orkOptions button{font-size:13px;padding:9px 4px}.orkGallery figcaption{font-size:14px}}

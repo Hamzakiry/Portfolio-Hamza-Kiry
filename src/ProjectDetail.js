@@ -1,3 +1,4 @@
+import OrkestraGallery from "./components/OrkestraGallery";
 import ProjectDemo from "./components/ProjectDemo";
 import StockExample from "./components/StockExample";
 import { useEffect, useState } from "react";
@@ -32,6 +33,7 @@ export default function ProjectDetail() {
         {["sneaks","flight-radar-analytics"].includes(slug) && <button className="primary-button" aria-expanded={demo===slug} aria-controls="project-demo" onClick={()=>setDemo(demo===slug ? null : slug)}><Text value={demo===slug ? "Close demo" : "Try the demo"}/></button>}
         <a href={project.link} className="primary-button" target="_blank" rel="noopener noreferrer"><Text value="View GitHub repository"/><ArrowUpRight size={17}/></a>
       </header>
+      {slug === "orkestra-ai" && <OrkestraGallery project={project}/>}
       <div id="project-demo">{demo===slug && <ProjectDemo slug={slug}/>}</div>
       {slug === "atelier-stock-sap-cap" && <StockExample/>}
       <section className="project-detail-section" aria-labelledby="project-goal">
@@ -47,7 +49,7 @@ export default function ProjectDetail() {
         <span className="eyebrow">03 / <Text value="DELIVERY & LEARNING"/></span><h2 id="project-learning"><Text value="Technical practice and scope"/></h2>
         <p><Text value={details.learning}/></p>{details.contributions && <><h3><Text value="My contribution"/></h3><ul className="project-feature-list">{details.contributions.map(item => <li key={item}><Text value={item}/></li>)}</ul></>}<p className="project-scope-note"><Text value={details.scope}/></p>{details.improvements && <><h3><Text value="Recommended next steps"/></h3><ul className="project-feature-list">{details.improvements.map(item => <li key={item}><Text value={item}/></li>)}</ul></>}
       </section>
-      <section className="project-detail-section" aria-labelledby="project-preview">
+      {slug !== "orkestra-ai" && <section className="project-detail-section" aria-labelledby="project-preview">
         <span className="eyebrow">04 / <Text value={!!details.previewKind ? "PROJECT VISUALS" : "PROJECT SCREENSHOTS"}/></span><h2 id="project-preview"><Text value={!!details.previewKind ? "Project visuals" : "Project preview"}/></h2>
         <div className="project-evidence-grid"><figure className={details.previewPortrait ? "evidence-mobile" : "evidence-wide"}>
           <a href={project.thumbnail} target="_blank" rel="noopener noreferrer" aria-label={t("Open full-resolution image")+': '+t(project.title)}><picture>{details.previewMobile && <source media="(max-width: 700px)" srcSet={details.previewMobile}/>}<img src={project.thumbnail} alt={t(details.previewAlt || project.title)} loading="lazy" decoding="async"/></picture></a>
@@ -56,7 +58,7 @@ export default function ProjectDetail() {
           <a href={shot.src} target="_blank" rel="noopener noreferrer" aria-label={t("Open full-resolution image")+': '+t(shot.title)}><img src={shot.src} alt={t(shot.alt)} loading="lazy" decoding="async"/></a>
           <figcaption><h3><Text value={shot.title}/></h3><p><Text value={shot.caption}/></p><a href={shot.src} target="_blank" rel="noopener noreferrer"><Text value="Open full-resolution image"/><ArrowUpRight size={14}/></a></figcaption>
         </figure>)}</div>
-      </section>
+      </section>}
     </>}
   </main><PortfolioFooter/></div>;
 }
