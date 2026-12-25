@@ -25,8 +25,21 @@ export default function WorkParticles({ phase, reduced }) {
   const particles=shapes[0].map((point,i)=>({x:point.x,y:point.y,vx:0,vy:0,seed:i*.71}));
   const pointer={x:-999,y:-999};let width=0,height=0,frame=0,resizeFrame=0,visible=true,previous=0,lastPhase=-1,settled=0;
   const resize=()=>{const r=element.getBoundingClientRect();width=r.width;height=r.height;const dpr=Math.min(window.devicePixelRatio||1,2);element.width=Math.round(width*dpr);element.height=Math.round(height*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);settled=0;start();};
-  const position=e=>{if(e.pointerType==='touch'||motionReduced.current)return;const r=element.getBoundingClientRect();pointer.x=(e.clientX-r.left)/r.width*300;pointer.y=(e.clientY-r.top)/r.height*230;settled=0;start();};
+  const position=e=>{if(!e.isPrimary||motionReduced.current)return;const r=element.getBoundingClientRect();pointer.x=(e.clientX-r.left)/r.width*300;pointer.y=(e.clientY-r.top)/r.height*230;settled=0;start();};
   const leave=()=>{pointer.x=-999;pointer.y=-999;settled=0;start();};
+  // Keep a brief impulse even if a tap ends before the next paint.
+  let releaseTimer;
+  function touchStart(e) {
+    if (e.pointerType !== "touch" || !e.isPrimary) return;
+    clearTimeout(releaseTimer);
+    position(e);
+  }
+  function release(e) {
+    if (!e.isPrimary) return;
+    if (e.pointerType !== "touch") return leave();
+    clearTimeout(releaseTimer);
+    releaseTimer = setTimeout(leave, 110);
+  }
   function draw(time){frame=0;if(!visible||document.hidden)return;const dt=previous?Math.min((time-previous)/16.67,2):1;previous=time;
    const target=shapes[currentPhase.current],rgb=colors[currentPhase.current],reduce=motionReduced.current;
    if(lastPhase!==currentPhase.current){settled=0;lastPhase=currentPhase.current;}
@@ -49,12 +62,12 @@ export default function WorkParticles({ phase, reduced }) {
   const observer=new ResizeObserver(()=>{cancelAnimationFrame(resizeFrame);resizeFrame=requestAnimationFrame(resize);});observer.observe(element);
   const intersection=new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible){settled=0;start();}else{cancelAnimationFrame(frame);frame=0;} });intersection.observe(element);
   const visibility=()=>{if(!document.hidden){settled=0;start();}};document.addEventListener('visibilitychange',visibility);
-  element.addEventListener('pointermove',position);element.addEventListener('pointerleave',leave);
+  const listeners = {pointerdown:touchStart, pointermove:position, pointerleave:release, pointercancel:release};
+  for (const [event, handler] of Object.entries(listeners)) element.addEventListener(event, handler, {passive:true});
   // Phase changes wake a settled canvas without an idle animation loop.
   const wake=()=>{settled=0;start();};element.addEventListener('work-phase',wake);
-  resize();return()=>{cancelAnimationFrame(frame);cancelAnimationFrame(resizeFrame);observer.disconnect();intersection.disconnect();document.removeEventListener('visibilitychange',visibility);element.removeEventListener('pointermove',position);element.removeEventListener('pointerleave',leave);element.removeEventListener('work-phase',wake);};
+  resize();return()=>{cancelAnimationFrame(frame);cancelAnimationFrame(resizeFrame);observer.disconnect();intersection.disconnect();document.removeEventListener('visibilitychange',visibility);clearTimeout(releaseTimer);for(const [event,handler] of Object.entries(listeners)) element.removeEventListener(event,handler);element.removeEventListener('work-phase',wake);};
  },[]);
  useEffect(()=>{canvas.current?.dispatchEvent(new Event('work-phase'));},[phase,reduced]);
  return <canvas ref={canvas} className="work-particle-canvas" aria-hidden="true"/>;
 }
-
