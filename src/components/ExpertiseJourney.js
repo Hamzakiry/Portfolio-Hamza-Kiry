@@ -6,9 +6,36 @@ import { useLanguage } from "../i18n/Language";
 import { products } from "../profileData/projects";
 
 const stages = [
-  { icon: Database, label: ["Data", "Données"], subtitle: ["Collect & display", "Collecter et afficher"], title: "Nador Flight Monitor", description: ["Collecting OpenSky observations and displaying flight positions and details in a simple Flutter application.", "Collecter les observations OpenSky et afficher les positions et les détails des vols dans une application Flutter simple."], stack: "OpenSky API / Dart / Flutter" },
-  { icon: BrainCircuit, label: ["Artificial intelligence", "Intelligence artificielle"], subtitle: ["Analyze & assist", "Analyser et assister"], title: "Intelligent Quotation with Odoo 17 & Local AI", description: ["Connecting local AI with an ERP workflow, from needs analysis and cost estimation to quotation and business operations.", "Relier l’IA locale à un processus ERP, de l’analyse des besoins et de l’estimation des coûts aux devis et aux opérations métier."], stack: "Ollama / FastAPI / Odoo 17" },
-  { icon: Workflow, label: ["Business applications", "Applications métier"], subtitle: ["Build & connect", "Construire et connecter"], title: "Atelier Stock — SAP CAP", description: ["Making stock operations accessible through a bilingual application: batches, FEFO stock issues, roles and audit trails with SAP CAP.", "Faciliter la gestion des stocks avec une application bilingue : lots, sorties FEFO, rôles et traçabilité avec SAP CAP."], stack: "SAP CAP / CDS / OData V4 / Node.js" }
+  {
+    icon: Database, label: ["Big Data", "Big Data"],
+    subtitle: ["Process & segment", "Traiter et segmenter"],
+    title: "Retail Big Data Analytics",
+    description: [
+      "I reconciled 1,067,371 sales records in PySpark to avoid double counting, then used MLlib to group 5,878 customers by purchasing behaviour.",
+      "J’ai rapproché 1 067 371 lignes de ventes avec PySpark pour éviter les doubles comptes, puis regroupé 5 878 clients selon leurs habitudes d’achat avec MLlib."
+    ],
+    stack: "PySpark / MLlib / Docker"
+  },
+  {
+    icon: BrainCircuit, label: ["Artificial intelligence", "Intelligence artificielle"],
+    subtitle: ["Assist with quotations", "Aider à préparer les devis"],
+    title: "Intelligent Quotation with Odoo 17 & Local AI",
+    description: [
+      "During my internship, I integrated a local AI assistant into Odoo 17. It finds similar projects and helps sales staff prepare quotations for review.",
+      "En stage, j’ai intégré à Odoo 17 un assistant IA local qui retrouve des projets similaires et aide les commerciaux à préparer les devis. La validation reste entre leurs mains."
+    ],
+    stack: "Odoo 17 / FastAPI / RAG / Ollama"
+  },
+  {
+    icon: Workflow, label: ["Business applications", "Applications métier"],
+    subtitle: ["Plan with SAP CAP", "Planifier avec SAP CAP"],
+    title: "Orkestra AI",
+    description: [
+      "I built a daily planner with SAP CAP that brings appointments and suggestions from Muse and Codex reports together. Users choose which tasks to schedule.",
+      "J’ai créé un agenda avec SAP CAP qui réunit les rendez-vous et les suggestions issues des bilans de Muse et Codex. L’utilisateur choisit les tâches à planifier."
+    ],
+    stack: "SAP CAP / Node.js / OData V4 / Python / MCP"
+  }
 ];
 
 export default function ExpertiseJourney() {
