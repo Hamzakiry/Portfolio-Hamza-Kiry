@@ -31,8 +31,8 @@ const stages = [
     subtitle: ["Plan with SAP CAP", "Planifier avec SAP CAP"],
     title: "Orkestra AI",
     description: [
-      "I built a daily planner with SAP CAP that brings appointments and suggestions from Muse and Codex reports together. Users choose which tasks to schedule.",
-      "J’ai créé un agenda avec SAP CAP qui réunit les rendez-vous et les suggestions issues des bilans de Muse et Codex. L’utilisateur choisit les tâches à planifier."
+      "I built a SAP CAP planner that finds free slots around meetings and breaks. A weekly dashboard shows which tasks are complete and what still needs a slot.",
+      "J’ai développé avec SAP CAP un agenda qui trouve des créneaux entre les rendez-vous et les pauses. Le bilan hebdomadaire distingue les tâches terminées de celles qui restent à placer."
     ],
     stack: "SAP CAP / Node.js / OData V4 / Python / MCP"
   }

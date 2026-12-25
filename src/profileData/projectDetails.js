@@ -21,6 +21,10 @@ import flightMobile from "../images/nador-flight-monitor/live-mobile.webp";
 import flightWorld from "../images/nador-flight-monitor/live-world.webp";
 
 // Case-study summaries based on the linked public repositories.
+import orkAnalytics1440 from "../images/orkestra/analytics-1440.png";
+import orkAnalytics390 from "../images/orkestra/analytics-390.png";
+import orkSlots1440 from "../images/orkestra/slots-1440.png";
+import orkSlots390 from "../images/orkestra/slots-390.png";
 import orkDay from "../images/orkestra/day.webp";
 import orkPreview from "../images/orkestra/preview.webp";
 import orkMonth from "../images/orkestra/month.webp";
@@ -28,13 +32,13 @@ import orkMobile from "../images/orkestra/mobile.webp";
 export const projectDetails = {
   "Orkestra AI": {
   "slug": "orkestra-ai",
-  "previewAlt": "Daily agenda with four tasks and two proposed actions",
+  "previewAlt": "Weekly dashboard showing planned hours, completed tasks and assistant contributions",
   "context": "PERSONAL PROJECT · LOCAL PROTOTYPE · SIMULATED REPORTS",
   "goal": "I wanted to answer one question each morning. What do I need to do myself, and what can wait? Orkestra keeps my commitments visible while I review new suggestions.",
   "features": [
-    "The daily view puts overdue tasks first, then sorts by priority and time.",
+    "The planner uses deadlines, duration and priority to find the first free slot today or tomorrow. It flags tasks that cannot fit before their deadline.",
     "A Python gateway translates Model Context Protocol (MCP) calls into OData V4 requests. SAP CAP checks the report and stores it in SQLite.",
-    "The planner proposes free time slots around fixed meetings and breaks. Only the user can confirm the schedule."
+    "Weekly and monthly charts compare planned hours and completion rates. Users can see which assistant suggestions they scheduled, declined, merged or left pending."
   ],
   "flow": [
     "Assistant reports",
@@ -43,7 +47,7 @@ export const projectDetails = {
     "SQLite",
     "Personal agenda"
   ],
-  "learning": "I tested two cases that look similar. Sending the same report twice creates one suggestion. Two assistants proposing the same task produce two suggestions that the user can compare and merge.",
+  "learning": "I split time slots at midnight in Casablanca so a task spanning two days counts once while its minutes are allocated to each day. All 46 local tests passed, including checks for duplicate imports, user isolation and mobile layouts.",
   "scope": "I tested the MCP server locally with SAP CAP and a temporary SQLite database. The examples use simulated reports. SAP BTP deployment is pending environment access. Live Muse sync has yet to be tested.",
   "technologies": [
     "SAP CAP",
@@ -56,6 +60,20 @@ export const projectDetails = {
     "Playwright"
   ],
   "screenshots": [
+    {
+      "src": orkAnalytics1440,
+      "mobile": orkAnalytics390,
+      "title": "Activity dashboard",
+      "alt": "Weekly dashboard showing planned hours, completed tasks and assistant contributions",
+      "caption": "In this test week, 3 of 7 activities are complete (43%). The 9 h 30 shown is scheduled time, not a record of hours worked."
+    },
+    {
+      "src": orkSlots1440,
+      "mobile": orkSlots390,
+      "title": "Suggested slots",
+      "alt": "Two proposed time slots for unfinished tasks, starting at 10:30 and 11:15",
+      "caption": "A 45-minute review fits at 10:30, followed by 90 minutes of preparation at 11:15. Each change needs confirmation."
+    },
     {
       "src": orkDay,
       "title": "My day",

@@ -1,4 +1,4 @@
-import orkDay from "../images/orkestra/day.webp";
+import orkDashboard from "../images/orkestra/analytics-1440.png";
 import pulseCover from "../images/pulse/stream.png";
 import retailCover from "../images/retail/ventes.png";
 import stockImage from "../images/atelier-stock-sap-cap/graphs.png";
@@ -102,9 +102,9 @@ products.splice(4, 0, {
 
 products.splice(5, 0, {
   title: "Orkestra AI",
-  thumbnail: orkDay,
+  thumbnail: orkDashboard,
   link: "https://github.com/Hamzakiry/Orkestra-AI",
-  description: "I built a personal planner with SAP CAP and a Python MCP server. It brings overdue tasks, fixed appointments and suggestions from Muse and Codex reports into one daily view."
+  description: "I built a SAP CAP planner that suggests when to resume unfinished tasks. Its dashboard shows planned hours, completion rates and how users handle suggestions from Muse and Codex."
 });
 
 // Every gallery and homepage card opens its case study before the source repository.
